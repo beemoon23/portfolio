@@ -251,3 +251,33 @@ body{
 
 .project-state{font:8px var(--mono);letter-spacing:.8px;color:#83d7bd;border:1px solid rgba(98,198,160,.28);background:rgba(35,105,83,.12);padding:5px 7px;border-radius:3px}
 @media print{.project-state{color:#245b45!important;background:#fff!important;border-color:#8aa99a!important}}
+
+
+/* Visuais dos novos projetos da família SoutoTech */
+.art-enchant{background:radial-gradient(ellipse at 50% 45%,#25435b,#101c2b 70%)}
+.enchant-screen,.toolkit-window,.download-window,.shot-frame{
+  position:relative;z-index:1;width:min(270px,88%);padding:19px;
+  display:grid;gap:11px;border:1px solid rgba(130,181,213,.48);border-radius:6px;
+  background:linear-gradient(145deg,rgba(24,47,68,.96),rgba(11,23,37,.97));
+  box-shadow:0 15px 38px rgba(0,0,0,.4),inset 0 1px rgba(255,255,255,.08)
+}
+.enchant-screen span,.toolkit-window span,.download-window span,.shot-frame span{font:8px var(--mono);letter-spacing:1.2px;color:#8fc4e4}
+.enchant-screen b,.toolkit-window b,.download-window b{font-size:14px;color:#e5f2fc}
+.enchant-screen small,.toolkit-window small,.download-window small{font:8px var(--mono);color:#89a5bd}
+.art-toolkit{background:radial-gradient(ellipse at 50% 50%,#29465b,#0d1927 72%)}
+.toolkit-window>div{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.toolkit-window>div i{height:27px;border:1px solid rgba(104,186,213,.38);border-radius:3px;background:linear-gradient(145deg,#23516a,#152c40)}
+.art-downloader{background:radial-gradient(ellipse at 50% 50%,#3a3d66,#121a2e 72%)}
+.download-progress{height:6px;border-radius:10px;background:#26364e;overflow:hidden}
+.download-progress i{display:block;width:72%;height:100%;background:linear-gradient(90deg,#6b9ff5,#72d8d0);border-radius:10px}
+.art-snowshot{background:radial-gradient(ellipse at 50% 50%,#22515a,#101c2a 72%)}
+.shot-frame{height:130px;display:block;padding:13px}
+.shot-crop{height:78px;margin-bottom:9px;border:1px solid rgba(114,211,200,.65);background:linear-gradient(135deg,#1d3c50 0 48%,#16293b 48% 100%);position:relative}
+.shot-crop:after{content:"";position:absolute;inset:17px 34px;border:1px dashed #8bd8ce;box-shadow:0 0 16px rgba(111,219,205,.25)}
+.project-private-note{display:inline-block;margin-top:4px;color:#9baabd;font-size:9px}
+.project-info .detail-trigger{margin-bottom:9px}
+.project-info>a.text-link{display:inline-block;margin:0 12px 7px 0}
+.project-info .detail-trigger{margin-right:12px}
+@media(max-width:600px){
+ .enchant-screen,.toolkit-window,.download-window{width:88%}
+}
