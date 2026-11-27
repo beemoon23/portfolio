@@ -8,16 +8,20 @@ nav?.querySelectorAll("a").forEach(link => link.addEventListener("click", () => 
   nav.classList.remove("open");
   toggle?.setAttribute("aria-expanded", "false");
 }));
-document.querySelector("#year").textContent = new Date().getFullYear();
-const observer = new IntersectionObserver(entries => {
+const yearNode = document.querySelector("#year");
+if (yearNode) yearNode.textContent = new Date().getFullYear();
+const observer = "IntersectionObserver" in window ? new IntersectionObserver(entries => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
       entry.target.classList.add("visible");
       observer.unobserve(entry.target);
     }
   });
-}, { threshold: 0.12 });
-document.querySelectorAll(".reveal").forEach(item => observer.observe(item));
+}, { threshold: 0.12 }) : null;
+document.querySelectorAll(".reveal").forEach(item => {
+  if (observer) observer.observe(item);
+  else item.classList.add("visible");
+});
 
 // Interações da interface SoutoTech: árvore de talentos e diário de missões.
 const detailDialog = document.querySelector("#detail-dialog");
