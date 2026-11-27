@@ -29,10 +29,10 @@ const dialogTitle = document.querySelector("#dialog-title");
 const dialogKicker = document.querySelector("#dialog-kicker");
 const dialogDescription = document.querySelector("#dialog-description");
 const dialogFacts = document.querySelector("#dialog-facts");
+const dialogSections = document.querySelector("#dialog-sections");
 const dialogLink = document.querySelector("#dialog-link");
 
-const detailContent = {
-  talents: {
+const detailContent = {talents: {
     support: {
       kicker: "ESPECIALIZAÇÃO / 01",
       title: "Suporte & Operações",
@@ -58,65 +58,7 @@ const detailContent = {
       facts: ["JavaScript, HTML e CSS", "C# e .NET", "Git e GitHub", "Docker em ambientes de desenvolvimento"]
     }
   },
-  projects: {
-    luna: {
-      kicker: "MISSÃO 01 / AUTOMAÇÃO",
-      title: "Luna — Assistente de atendimento",
-      description: "Bot de WhatsApp integrado ao GLPI para apoiar a abertura e o acompanhamento de chamados. O projeto trabalha com fluxos de atendimento, integração via API e regras de encaminhamento.",
-      facts: ["Node.js", "WhatsApp / Baileys", "GLPI 11 e API", "Projeto em evolução contínua"],
-      link: "https://github.com/beemoon23/botglpiwhatsapp",
-      linkLabel: "Abrir repositório da Luna"
-    },
-    netwatch: {
-      kicker: "MISSÃO 02 / INFRAESTRUTURA",
-      title: "Netwatch — Monitor de rede",
-      description: "Painel de monitoramento para acompanhar dispositivos e serviços da infraestrutura, combinando verificações de conectividade, testes TCP e visualização de eventos.",
-      facts: ["Node.js", "Verificações ICMP e TCP", "Dashboard web", "Projeto em evolução"],
-      link: "https://github.com/beemoon23/netwatch",
-      linkLabel: "Abrir repositório do Netwatch"
-    },
-    enchantdesk: {
-      kicker: "MISSÃO 04 / SUPORTE REMOTO",
-      title: "EnchantDesk — Suporte remoto",
-      description: "Ferramenta de suporte remoto com três componentes: agente na máquina atendida, servidor hub e visualizador desktop. O acesso exige que a pessoa na máquina remota aceite a solicitação antes de iniciar a captura e o controle. O README também documenta transferência de arquivos e compartilhamento de área de transferência.",
-      facts: ["Node.js", "Electron", "WebSocket", "Consentimento explícito", "Transferência de arquivos"],
-      link: "https://github.com/beemoon23/enchantdesk",
-      linkLabel: "Abrir repositório do EnchantDesk"
-    },
-    snowtoolkit: {
-      kicker: "MISSÃO 05 / ADMINISTRAÇÃO WINDOWS",
-      title: "SnowToolkit — Caixa de ferramentas",
-      description: "Aplicativo Windows criado por Guilherme Souto, com painel de CPU, memória, disco e rede; ferramentas de diagnóstico, reparo, gerenciamento de espaço e otimização. O projeto documenta modo Simular, ponto de restauração e avisos para operações que alteram o sistema.",
-      facts: ["Go", "WebView2", "Windows", "18 páginas de ferramentas", "Build e releases automatizados"],
-      link: "https://github.com/beemoon23/SnowToolkit/releases/latest",
-      linkLabel: "Ver releases do SnowToolkit"
-    },
-    snowdownloader: {
-      kicker: "MISSÃO 06 / MÍDIA & CONVERSÃO",
-      title: "SnowDownloader — Downloads e conversão",
-      description: "Aplicativo Windows com interface própria para gerenciar downloads de fontes compatíveis e converter arquivos locais entre formatos de vídeo e áudio. Utiliza yt-dlp e FFmpeg, com fila, histórico, opções avançadas e atualização automática. Use somente para conteúdo próprio ou cujo download você esteja autorizado a realizar.",
-      facts: ["Go", "yt-dlp", "FFmpeg", "Fila de downloads", "Conversão de formatos"],
-      link: "https://github.com/beemoon23/SnowDownloader/releases/latest",
-      linkLabel: "Ver releases do SnowDownloader"
-    },
-    snowshot: {
-      kicker: "MISSÃO 07 / PRODUTIVIDADE",
-      title: "SnowShot — Captura de tela",
-      description: "Aplicativo Windows para capturar regiões, monitores ou a janela ativa. Inclui atalhos globais, editor com setas, retângulos, destaque, desfoque, texto e numeração, além de bandeja do sistema e histórico de capturas.",
-      facts: ["Go", "Windows API", "Atalhos globais", "Editor de imagens", "Bandeja do sistema"],
-      link: "https://github.com/beemoon23/SnowShot/releases/latest",
-      linkLabel: "Ver releases do SnowShot"
-    },
-    battery: {
-      kicker: "MISSÃO 03 / WINDOWS",
-      title: "BatteryTray — Monitor de bateria",
-      description: "Aplicativo para Windows 11 desenvolvido em .NET, com foco em exibir o estado de bateria de dispositivos e periféricos. A compatibilidade depende das informações que cada dispositivo disponibiliza ao sistema.",
-      facts: ["C# e .NET 8", "Windows 11 x64", "Aplicação na área de notificação", "Protótipo em desenvolvimento"],
-      link: "https://github.com/beemoon23",
-      linkLabel: "Ver perfil e repositórios"
-    }
-  }
-};
+  projects:{"luna":{"kicker":"MISSÃO 01 / AUTOMAÇÃO","title":"Luna — Assistente de atendimento","description":"Assistente de atendimento interno pelo WhatsApp, integrada ao GLPI. O projeto organiza a abertura de solicitações e dá continuidade ao acompanhamento até a resolução, reduzindo a fragmentação entre conversa e registro de suporte.","facts":["Node.js 20+","WhatsApp com Baileys","GLPI REST API","Armazenamento JSON e serviço Linux"],"sections":[{"title":"Contexto","body":"Solicitações recebidas por mensagens podem ficar dispersas e difíceis de acompanhar. A Luna foi concebida para transformar a conversa em um fluxo de atendimento estruturado."},{"title":"Abordagem","body":"A pessoa percorre um fluxo guiado no WhatsApp. A aplicação registra a solicitação no GLPI, organiza informações de categoria e área e oferece consultas e acompanhamento de status."},{"title":"Componentes","body":"Integração com a API REST do GLPI, camada de conversa via Baileys, regras de roteamento e execução contínua em Linux com systemd."},{"title":"Aprendizados","body":"Integração entre sistemas, desenho de fluxos conversacionais, controle de acesso, resiliência de processos e organização de filas de atendimento."}],"link":"https://github.com/vale-encantado/botglpiwhatsapp","linkLabel":"Abrir repositório público da Luna"},"netwatch":{"kicker":"MISSÃO 02 / INFRAESTRUTURA","title":"Netwatch — Monitoramento de rede","description":"Painel de monitoramento para acompanhar disponibilidade e instabilidade de dispositivos e serviços. Reúne verificações de conectividade, testes TCP e visualização de eventos em uma interface web.","facts":["Node.js 18+","ICMP e TCP","Dashboard web integrado","Topologia com relações de uplink"],"sections":[{"title":"Contexto","body":"Em uma infraestrutura distribuída, uma queda de conectividade pode gerar vários sintomas simultâneos. É importante distinguir falhas reais de perdas pontuais e identificar a origem provável."},{"title":"Abordagem","body":"O monitor combina rodadas de verificação, limiares de falha e estado de instabilidade. Uma verificação de referência ajuda a evitar que uma falha de conectividade do próprio monitor seja interpretada como queda geral."},{"title":"Componentes","body":"Monitor ICMP, checagens TCP para serviços, painel web, histórico de eventos e relações pai/filho entre equipamentos para representar dependências de uplink."},{"title":"Aprendizados","body":"Observabilidade de infraestrutura, tratamento de falsos positivos, modelagem de dependências, monitoramento de serviços e construção de dashboards operacionais."}],"link":"https://github.com/beemoon23/netwatch","linkLabel":"Abrir repositório público do Netwatch"},"battery":{"kicker":"MISSÃO 03 / WINDOWS","title":"BatteryTray — Monitor de bateria","description":"Protótipo de aplicativo para Windows 11, desenvolvido em .NET, com foco em exibir informações de bateria de dispositivos e periféricos conectados.","facts":["C# e .NET 8","Windows 11 x64","Aplicação na área de notificação","Protótipo em desenvolvimento"],"sections":[{"title":"Contexto","body":"Alguns periféricos conectados por receptores USB não disponibilizam o nível de bateria por interfaces padronizadas do Windows, o que torna a detecção um desafio."},{"title":"Abordagem","body":"O projeto investiga os caminhos de identificação e leitura de informações expostas pelo sistema e pelos dispositivos, respeitando as limitações de cada fabricante."},{"title":"Estado atual","body":"É um protótipo pessoal. A compatibilidade varia conforme o dispositivo e as informações que ele disponibiliza; não é apresentada como compatibilidade universal."},{"title":"Aprendizados","body":"Desenvolvimento desktop em .NET, integração com recursos do Windows e investigação de dispositivos HID."}],"link":"https://github.com/beemoon23","linkLabel":"Ver perfil e repositórios públicos"},"enchantdesk":{"kicker":"MISSÃO 04 / SUPORTE REMOTO","title":"EnchantDesk — Suporte remoto","description":"Ferramenta de suporte remoto com agente na máquina atendida, servidor intermediário e aplicativo visualizador. A conexão exige consentimento explícito antes de iniciar a captura e o controle.","facts":["Node.js","Electron","WebSocket","Consentimento obrigatório","Transferência de arquivos e clipboard"],"sections":[{"title":"Arquitetura","body":"O agente estabelece comunicação com um hub Linux. O visualizador desktop conecta ao hub e solicita acesso à máquina identificada."},{"title":"Privacidade e controle","body":"A pessoa na máquina atendida precisa aceitar a solicitação antes de qualquer captura de tela começar."},{"title":"Recursos","body":"Streaming de tela, controle de mouse e teclado, transferência de arquivos nos dois sentidos, sincronização de área de transferência e registro de conexões."},{"title":"Aprendizados","body":"Comunicação em tempo real, arquitetura cliente-servidor, aplicações desktop e desenho de fluxos de acesso com consentimento."}],"link":"https://github.com/beemoon23/enchantdesk","linkLabel":"Abrir repositório público do EnchantDesk"},"snowtoolkit":{"kicker":"MISSÃO 05 / ADMINISTRAÇÃO WINDOWS","title":"SnowToolkit — Caixa de ferramentas","description":"Aplicativo Windows em Go que reúne monitoramento do sistema, diagnóstico, reparo, gerenciamento de espaço e ferramentas de administração em uma interface desktop.","facts":["Go","WebView2","18 páginas de ferramentas","Modo Simular e ponto de restauração","Build e releases automatizados"],"sections":[{"title":"Objetivo","body":"Concentrar tarefas comuns de diagnóstico e manutenção do Windows em uma ferramenta única, com interface acessível."},{"title":"Recursos","body":"Painel de CPU, memória, disco e rede; mapa de espaço; ferramentas de rede e segurança; reparo SFC/DISM e opções de otimização."},{"title":"Cuidados","body":"O projeto documenta modo Simular, ponto de restauração e avisos para operações que alteram o sistema. Algumas ações não têm desfazer, portanto exigem atenção."},{"title":"Aprendizados","body":"Go para desktop, integração com WebView2, automação de build e publicação de releases."}],"link":"https://github.com/beemoon23/SnowToolkit","linkLabel":"Abrir repositório público do SnowToolkit"},"snowdownloader":{"kicker":"MISSÃO 06 / MÍDIA & CONVERSÃO","title":"SnowDownloader — Downloads e conversão","description":"Aplicativo Windows com interface própria para organizar downloads de fontes compatíveis e converter arquivos locais entre formatos de vídeo e áudio.","facts":["Go","yt-dlp","FFmpeg","Fila e histórico","Instalador e versão portátil"],"sections":[{"title":"Recursos","body":"Fila de downloads, histórico, opções avançadas, notificações, operação em segundo plano pela bandeja e conversão de arquivos locais."},{"title":"Arquitetura","body":"A interface desktop coordena o yt-dlp para downloads e o FFmpeg para conversão, com ferramentas auxiliares obtidas pelo próprio aplicativo."},{"title":"Distribuição","body":"O GitHub Actions compila o executável e o instalador e publica os artefatos nas releases do projeto."},{"title":"Uso responsável","body":"O aplicativo deve ser usado apenas com conteúdo próprio ou cujo download esteja autorizado, respeitando direitos e termos das plataformas."}],"link":"https://github.com/beemoon23/SnowDownloader","linkLabel":"Abrir repositório público do SnowDownloader"},"snowshot":{"kicker":"MISSÃO 07 / PRODUTIVIDADE","title":"SnowShot — Captura de tela","description":"Aplicativo Windows para capturar regiões, monitores ou a janela ativa, com atalhos globais, editor de marcações, histórico e integração com a bandeja do sistema.","facts":["Go","Windows API","Atalhos globais","Editor de marcações","Instalador e versão portátil"],"sections":[{"title":"Recursos","body":"Captura de área, tela inteira e janela ativa; cópia para a área de transferência; salvamento em PNG e atalhos globais."},{"title":"Editor","body":"Ferramentas para setas, retângulos, destaque, desfoque, texto e numeração, com desfazer e refazer."},{"title":"Distribuição","body":"Build automatizado para gerar executável e instalador Windows e publicar releases."},{"title":"Aprendizados","body":"Integração com APIs do Windows, captura de tela, atalhos globais, edição de imagem e experiência desktop."}],"link":"https://github.com/beemoon23/SnowShot","linkLabel":"Abrir repositório público do SnowShot"}}};
 
 function openDetail(data, category) {
   if (!detailDialog || !data) return;
@@ -129,6 +71,18 @@ function openDetail(data, category) {
     fact.textContent = item;
     return fact;
   }));
+  if (dialogSections) {
+    dialogSections.replaceChildren(...(data.sections || []).map(section => {
+      const article = document.createElement("section");
+      article.className = "dialog-section";
+      const heading = document.createElement("h3");
+      heading.textContent = section.title;
+      const paragraph = document.createElement("p");
+      paragraph.textContent = section.body;
+      article.append(heading, paragraph);
+      return article;
+    }));
+  }
   dialogLink.href = data.link || "#";
   dialogLink.hidden = !data.link;
   dialogLink.textContent = data.linkLabel || "Ver projetos no GitHub ↗";
