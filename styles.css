@@ -700,3 +700,135 @@ h1{ text-shadow:0 4px 30px rgba(176,127,255,.22) }
   .moon-disc{width:30%}
 }
 @media(prefers-reduced-motion:reduce){.moon-ring{animation:none}}
+
+
+/* Responsive pass — mobile-first refinements, touch and performance */
+*,*::before,*::after{box-sizing:border-box}
+html{width:100%;overflow-x:clip;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{min-width:320px;width:100%;overflow-x:clip}
+img,svg,video,canvas{max-width:100%;height:auto}
+button,a{-webkit-tap-highlight-color:transparent}
+a,button{touch-action:manipulation}
+:focus-visible{outline:2px solid #bceff0;outline-offset:4px}
+section[id]{scroll-margin-top:88px}
+.hero,.section-wrap{min-width:0}
+.hero-copy,.hero-visual,.section-heading,.project-info,.contact-content{min-width:0}
+.hero-description,.section-heading p,.project-info p,.career-entry p,.about-card p{overflow-wrap:anywhere}
+.project-grid,.about-grid,.achievement-grid,.talent-tree,.career-track{min-width:0}
+.project-card,.about-card,.career-entry,.achievement-card,.talent-node,.contact-card{min-width:0}
+.project-card{height:100%}
+.project-info{overflow-wrap:anywhere}
+.detail-dialog{max-width:min(92vw,620px);max-height:min(86dvh,760px);overflow:auto}
+.dialog-content{overflow-wrap:anywhere}
+.dialog-facts{display:flex;flex-wrap:wrap;gap:8px}
+.dialog-fact{max-width:100%;overflow-wrap:anywhere}
+.contact-card>a b{overflow-wrap:anywhere;word-break:break-word}
+.footer{gap:12px;flex-wrap:wrap}
+@media(max-width:900px){
+  .section-wrap{width:min(100% - 44px,760px)}
+  .hero{min-height:auto;padding-top:132px;padding-bottom:90px;gap:34px}
+  .hero-copy{max-width:680px}
+  .hero-visual{width:min(100%,570px);margin-inline:auto}
+  .career-track{grid-template-columns:1fr;gap:16px}
+  .career-track:before{left:27px;right:auto;top:26px;bottom:26px;width:1px;height:auto}
+  .career-entry{padding:25px 22px 22px 58px}
+  .career-marker{top:26px;left:19px}
+}
+@media(max-width:700px){
+  .site-header{padding-inline:20px}
+  .section-wrap{width:calc(100% - 36px)}
+  .hero{padding-top:116px;padding-bottom:72px;gap:25px}
+  .hero-copy{text-align:left}
+  .hero h1{font-size:clamp(39px,10.5vw,62px);line-height:1.12;overflow-wrap:anywhere}
+  .hero h2{font-size:clamp(17px,4.5vw,22px);line-height:1.45}
+  .hero-description{font-size:14px;line-height:1.8;max-width:58ch}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:10px}
+  .hero-actions .button{min-height:48px}
+  .hero-visual{min-height:390px}
+  .character-panel{width:min(100%,440px);margin-inline:auto}
+  .float-chip{font-size:10px}
+  .section-wrap:not(.hero){padding-top:62px;padding-bottom:28px}
+  .section-heading{display:grid;gap:12px}
+  .section-heading h2{font-size:clamp(27px,7vw,39px);line-height:1.22}
+  .section-heading p{font-size:13px;line-height:1.8}
+  .about-grid,.achievement-grid,.project-grid{grid-template-columns:1fr;gap:14px}
+  .about-card,.achievement-card{padding:22px}
+  .skills-panel{padding:18px}
+  .skill-group{gap:13px}
+  .talent-tree{grid-template-columns:1fr 1fr;gap:10px}
+  .talent-node{padding:16px 13px;min-height:155px}
+  .talent-node b{font-size:13px;line-height:1.4}
+  .talent-node small{font-size:10px;line-height:1.5}
+  .talent-node i{font-size:9px}
+  .project-art{min-height:190px}
+  .project-info{padding:20px}
+  .project-info h3{font-size:18px;line-height:1.35}
+  .project-info p{font-size:12px;line-height:1.75}
+  .project-top{gap:10px;align-items:flex-start;flex-wrap:wrap}
+  .project-number{font-size:8px;line-height:1.5}
+  .project-state{font-size:8px}
+  .career-metrics{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .contact-layout{grid-template-columns:1fr;gap:24px}
+  .contact-content{padding-top:4px}
+  .contact-content h2{font-size:clamp(28px,7vw,40px)}
+  .contact-content p{font-size:13px;line-height:1.85}
+  .contact-card{padding:19px}
+  .contact-actions{display:grid;grid-template-columns:1fr}
+  .contact-actions .button{width:100%;justify-content:space-between;min-height:48px}
+  .contact-bottom{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+  .footer{font-size:9px;line-height:1.6}
+  .moon-halo{width:min(100%,410px)}
+  .moon-star{font-size:16px}
+}
+@media(max-width:430px){
+  .site-header{padding-inline:16px}
+  .section-wrap{width:calc(100% - 30px)}
+  .hero{padding-top:105px}
+  .hero-actions{display:grid;grid-template-columns:1fr}
+  .hero-actions .button{width:100%;justify-content:space-between}
+  .hero-visual{min-height:350px}
+  .character-panel{padding:18px}
+  .character-identity{gap:12px}
+  .character-emblem{flex:0 0 68px;width:68px;height:68px}
+  .character-identity strong{font-size:12px}
+  .character-identity small{font-size:9px}
+  .character-stat{gap:6px;flex-wrap:wrap}
+  .character-stat span{font-size:8px}
+  .character-stat b{font-size:10px}
+  .character-panel-top,.character-panel-bottom{font-size:8px}
+  .chip-top{top:0;right:0}
+  .chip-bottom{bottom:0;left:0}
+  .talent-tree{grid-template-columns:1fr}
+  .talent-node{min-height:unset;display:grid;grid-template-columns:42px 1fr;column-gap:12px;align-items:center}
+  .talent-node .talent-icon{grid-row:span 3}
+  .talent-node small,.talent-node i{grid-column:2}
+  .career-entry{padding:22px 15px 18px 48px}
+  .career-marker{left:15px}
+  .career-metrics{gap:5px}
+  .career-metrics span{padding:8px 5px}
+  .career-metrics b{font-size:16px}
+  .career-metrics small{font-size:7px}
+  .project-art{min-height:165px}
+  .project-info{padding:17px}
+  .contact-card>a b{font-size:10px}
+  .contact-bottom{font-size:8px}
+}
+@media(max-width:360px){
+  .section-wrap{width:calc(100% - 24px)}
+  .hero h1{font-size:37px}
+  .character-panel{padding:15px}
+  .career-metrics{grid-template-columns:1fr}
+  .career-metrics span{display:flex;align-items:center;gap:8px}
+  .career-metrics small{margin:0}
+}
+@media(hover:none){
+  .about-card:hover,.project-card:hover,.career-entry:hover,.achievement-card:hover{transform:none}
+  .about-card:after,.career-entry:after,.achievement-card:after,.project-card:after{display:none}
+}
+@media(max-width:800px){
+  .about-card,.career-entry,.achievement-card,.skills-panel,.project-card,.talent-node,.contact-card,
+  .site-header,.character-panel{backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
