@@ -312,3 +312,9 @@ body{
   .resume-print-section ul{padding-left:18px}
   .resume-print-foot{margin-top:24px;padding-top:10px;border-top:1px solid #ccd6dd;font-size:8pt;color:#456276}
 }
+
+@media print{
+  main{display:block!important}
+  main>*{display:none!important}
+  main>.resume-print{display:block!important}
+}
