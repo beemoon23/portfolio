@@ -281,3 +281,34 @@ body{
 @media(max-width:600px){
  .enchant-screen,.toolkit-window,.download-window{width:88%}
 }
+
+
+/* Trajetória profissional e currículo imprimível */
+.career-section{padding:88px 0 34px}
+.career-track{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:32px}
+.career-track:before{content:"";position:absolute;left:8%;right:8%;top:17px;height:1px;background:linear-gradient(90deg,transparent,rgba(201,169,110,.55),rgba(105,181,220,.45),transparent)}
+.career-entry{position:relative;padding:42px 20px 21px;background:linear-gradient(145deg,#17283b,#0e1927);border:1px solid rgba(133,168,199,.25);border-radius:6px;box-shadow:inset 0 1px rgba(255,255,255,.05)}
+.career-marker{position:absolute;top:9px;left:20px;width:16px;height:16px;border:3px solid #15283c;border-radius:50%;background:#71c5df;box-shadow:0 0 0 1px rgba(201,169,110,.65),0 0 15px rgba(99,183,242,.35)}
+.career-entry-head small{font:8px var(--mono);letter-spacing:1.2px;color:var(--gold)}
+.career-entry h3{font-size:14px;margin:8px 0 9px}
+.career-entry p{font-size:11px;line-height:1.8;color:#a2b3c6;margin:0 0 15px}
+.career-entry .tags{display:flex;flex-wrap:wrap;gap:6px}
+.career-entry .tags span{font-size:8px;padding:5px 7px}
+.resume-print{display:none}
+@media(max-width:800px){.career-track{grid-template-columns:1fr;gap:12px}.career-track:before{left:27px;right:auto;top:25px;bottom:25px;width:1px;height:auto}.career-entry{padding:23px 18px 20px 50px}.career-marker{top:24px;left:19px}}
+@media print{
+  @page{size:A4;margin:16mm}
+  body{background:#fff!important;color:#17202b!important;font-family:Arial,sans-serif!important}
+  body>*:not(main),main,.ambient{display:none!important}
+  .resume-print{display:block!important;color:#17202b!important;font-size:10pt;line-height:1.5}
+  .resume-print-head{display:flex;justify-content:space-between;gap:20px;align-items:flex-start;border-bottom:2px solid #254b68;padding-bottom:15px}
+  .resume-brand{font-size:8pt;letter-spacing:2px;color:#416783;font-weight:bold}
+  .resume-print h1{font-size:25pt;margin:8px 0 2px;color:#142b3c}
+  .resume-print-head p{margin:0;color:#426075}
+  .resume-status{font-size:7pt;letter-spacing:1px;color:#6b7d8b}
+  .resume-print-section{margin-top:18px;break-inside:avoid}
+  .resume-print-section h2{font-size:11pt;text-transform:uppercase;letter-spacing:1px;color:#275575;border-bottom:1px solid #ccd6dd;padding-bottom:5px}
+  .resume-print-section p,.resume-print-section li{font-size:9pt;color:#283744}
+  .resume-print-section ul{padding-left:18px}
+  .resume-print-foot{margin-top:24px;padding-top:10px;border-top:1px solid #ccd6dd;font-size:8pt;color:#456276}
+}
