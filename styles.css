@@ -1024,3 +1024,58 @@ section[id]{scroll-margin-top:88px}
     min-height: 0;
   }
 }
+
+
+/* SoutoTech 3.0 — project case studies, accessible controls and consistent icons */
+.card-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  min-width: 46px;
+  padding: 0;
+  margin: 0 0 18px;
+  border-radius: 14px 7px 15px 8px;
+  font-size: 22px;
+  line-height: 1;
+  box-sizing: border-box;
+}
+.menu-toggle:focus-visible,
+.dialog-close:focus-visible,
+.text-link:focus-visible,
+.button:focus-visible,
+.nav a:focus-visible {
+  outline: 2px solid #c8aaff;
+  outline-offset: 4px;
+}
+.dialog-content { max-height: min(78dvh, 700px); overflow-y: auto; }
+.dialog-sections { display: grid; gap: 14px; margin: 22px 0; }
+.dialog-section {
+  padding: 16px 18px;
+  border: 1px solid rgba(209,188,245,.18);
+  border-radius: 16px 8px 18px 10px;
+  background: linear-gradient(145deg,rgba(87,65,123,.24),rgba(22,25,44,.4));
+}
+.dialog-section h3 {
+  margin: 0 0 7px;
+  color: #ead8ff;
+  font: 600 14px var(--display);
+}
+.dialog-section p {
+  margin: 0;
+  color: #c7bdd7;
+  font-size: 13px;
+  line-height: 1.75;
+}
+@media (max-width: 600px) {
+  #detail-dialog {
+    width: calc(100% - 24px);
+    max-width: 560px;
+    max-height: 88dvh;
+    padding: 18px;
+    border-radius: 22px 10px 24px 12px;
+  }
+  .dialog-content { max-height: calc(88dvh - 90px); }
+  .dialog-section { padding: 14px; }
+}
