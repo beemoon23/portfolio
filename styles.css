@@ -159,3 +159,92 @@ body{
   .character-stat b{text-align:left}
   .hero-visual{height:340px}
 }
+
+
+/* Expansão interativa: talentos, conquistas e fichas de missão */
+.talent-intro{display:flex;align-items:center;justify-content:space-between;gap:24px;margin:34px 0 16px}
+.talent-intro .section-kicker{margin:0;color:var(--gold)}
+.talent-intro p{max-width:420px;margin:0;color:var(--muted);font-size:11px;line-height:1.7}
+.talent-tree{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.talent-node{
+  min-height:190px;padding:20px 17px;display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:10px;
+  color:var(--text);cursor:pointer;
+  background:linear-gradient(150deg,#1a2b40,#101b2a 72%);
+  border:1px solid rgba(125,166,204,.3);border-radius:6px;
+  box-shadow:inset 0 1px rgba(255,255,255,.06),0 12px 28px rgba(0,0,0,.14);
+  transition:transform .22s,border-color .22s,box-shadow .22s;
+}
+.talent-node:hover,.talent-node:focus-visible{transform:translateY(-4px);border-color:rgba(201,169,110,.75);box-shadow:0 12px 30px rgba(0,0,0,.25),0 0 22px rgba(81,157,211,.12);outline:none}
+.talent-icon{
+  width:43px;height:43px;display:grid;place-items:center;
+  border:1px solid rgba(201,169,110,.55);border-radius:6px;
+  background:linear-gradient(145deg,#244766,#10243a);color:#b9dcf5;font-size:22px;
+  box-shadow:inset 0 0 0 3px rgba(201,169,110,.07);
+}
+.talent-node b{font-size:13px}
+.talent-node small{font-size:10px;line-height:1.6;color:#91a7bd}
+.talent-node i{font:8px var(--mono);letter-spacing:1px;color:var(--gold);font-style:normal;margin-top:auto}
+.achievements-section{padding-top:90px;padding-bottom:65px}
+.achievement-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.achievement-card{
+  min-height:142px;position:relative;display:grid;grid-template-columns:54px 1fr;gap:15px;align-items:start;
+  padding:21px;background:linear-gradient(145deg,#17283b,#0e1927);
+  border:1px solid rgba(133,168,199,.25);border-radius:6px;
+  box-shadow:inset 0 1px rgba(255,255,255,.05);
+}
+.achievement-icon{
+  width:48px;height:48px;display:grid;place-items:center;border-radius:6px;
+  border:1px solid rgba(201,169,110,.62);background:linear-gradient(145deg,#274763,#14283d);
+  color:#e0c58e;font-size:21px;box-shadow:inset 0 0 0 3px rgba(201,169,110,.07);
+}
+.achievement-card small{font:8px var(--mono);letter-spacing:1.2px;color:var(--gold)}
+.achievement-card h3{font-size:13px;margin:5px 0 7px}
+.achievement-card p{font-size:10px;line-height:1.7;color:var(--muted);margin:0;max-width:470px}
+.achievement-state{position:absolute;right:15px;top:15px;font:7px var(--mono);letter-spacing:.8px;color:#82b9dc;opacity:.8}
+.detail-trigger{display:inline-block;margin:2px 12px 0 0;padding:0;border:0;background:none;cursor:pointer;font-family:var(--font)}
+.detail-trigger:hover{text-decoration:underline}
+.detail-dialog{
+  width:min(560px,calc(100% - 30px));max-width:560px;padding:0;overflow:hidden;
+  color:var(--text);background:linear-gradient(145deg,#17283b,#0b1522);
+  border:1px solid rgba(153,185,213,.48);border-radius:8px;
+  box-shadow:0 30px 100px rgba(0,0,0,.7),inset 0 1px rgba(255,255,255,.08);
+}
+.detail-dialog::backdrop{background:rgba(2,7,13,.78);backdrop-filter:blur(5px)}
+.dialog-top{height:48px;padding:0 20px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(145,176,205,.2);font:9px var(--mono);letter-spacing:1.3px;color:#9cb4ca}
+.dialog-close{width:30px;height:30px;border:1px solid rgba(150,180,208,.3);border-radius:4px;background:#142438;color:#d9e8f6;font-size:21px;cursor:pointer}
+.dialog-content{padding:27px}
+.dialog-kicker{font:9px var(--mono);letter-spacing:1.3px;color:var(--gold)}
+.dialog-content h2{font-size:25px;letter-spacing:-.7px;margin:10px 0}
+.dialog-content>p{font-size:12px;line-height:1.85;color:#a4b5c8;margin:0 0 20px}
+.dialog-facts{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.dialog-fact{padding:8px 10px;border:1px solid rgba(126,164,197,.28);border-radius:4px;background:rgba(15,29,45,.8);font:9px var(--mono);color:#c2d4e5}
+.print-profile{cursor:pointer;font-family:var(--font)}
+@media(max-width:900px){
+  .talent-tree{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:600px){
+  .talent-intro{display:block}
+  .talent-intro p{margin-top:10px}
+  .talent-tree,.achievement-grid{grid-template-columns:1fr}
+  .talent-node{min-height:155px}
+  .achievement-card{padding:17px 15px;grid-template-columns:45px 1fr}
+  .achievement-icon{width:41px;height:41px}
+  .achievement-state{position:static;grid-column:2;margin-top:-5px}
+  .dialog-content{padding:21px}
+  .dialog-content h2{font-size:21px}
+}
+@media print{
+  body{background:#fff!important;color:#111!important}
+  .site-header,.ambient,.hero-visual,.scroll-hint,.hero-actions,.social-line,.detail-trigger,.dialog-dialog,.footer{display:none!important}
+  .hero{min-height:0;padding:35px 0;display:block}
+  .hero h1,.hero h2,.section-heading h2,.about-card h3,.skill-group h3,.project-info h3{color:#111!important}
+  .hero-description,.section-heading>p,.about-card p,.project-info p,.small-note{color:#333!important}
+  .section-wrap{width:100%;max-width:none}
+  .about-section,.skills-section,.projects-section,.achievements-section{padding:24px 0}
+  .about-card,.skills-panel,.project-card,.achievement-card,.talent-node{background:#fff!important;color:#111!important;border:1px solid #bbb!important;break-inside:avoid}
+  .tags span,.project-meta span,.dialog-fact{color:#222!important;background:#fff!important;border-color:#bbb!important}
+  .contact-section{background:#fff!important;color:#111!important}
+  .contact-content{padding:20px 0}
+  .contact-content h2,.contact-content p,.contact-bottom{color:#111!important}
+  .button{display:none!important}
+}
