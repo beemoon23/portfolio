@@ -71,6 +71,38 @@ const detailContent = {
       link: "https://github.com/beemoon23/netwatch",
       linkLabel: "Abrir repositório do Netwatch"
     },
+    enchantdesk: {
+      kicker: "MISSÃO 04 / SUPORTE REMOTO",
+      title: "EnchantDesk — Suporte remoto",
+      description: "Ferramenta de suporte remoto com três componentes: agente na máquina atendida, servidor hub e visualizador desktop. O acesso exige que a pessoa na máquina remota aceite a solicitação antes de iniciar a captura e o controle. O README também documenta transferência de arquivos e compartilhamento de área de transferência.",
+      facts: ["Node.js", "Electron", "WebSocket", "Consentimento explícito", "Transferência de arquivos"],
+      link: "https://github.com/beemoon23/enchantdesk",
+      linkLabel: "Abrir repositório do EnchantDesk"
+    },
+    snowtoolkit: {
+      kicker: "MISSÃO 05 / ADMINISTRAÇÃO WINDOWS",
+      title: "SnowToolkit — Caixa de ferramentas",
+      description: "Aplicativo Windows criado por Guilherme Souto, com painel de CPU, memória, disco e rede; ferramentas de diagnóstico, reparo, gerenciamento de espaço e otimização. O projeto documenta modo Simular, ponto de restauração e avisos para operações que alteram o sistema.",
+      facts: ["Go", "WebView2", "Windows", "18 páginas de ferramentas", "Build e releases automatizados"],
+      link: "https://github.com/beemoon23/SnowToolkit/releases/latest",
+      linkLabel: "Ver releases do SnowToolkit"
+    },
+    snowdownloader: {
+      kicker: "MISSÃO 06 / MÍDIA & CONVERSÃO",
+      title: "SnowDownloader — Downloads e conversão",
+      description: "Aplicativo Windows com interface própria para gerenciar downloads de fontes compatíveis e converter arquivos locais entre formatos de vídeo e áudio. Utiliza yt-dlp e FFmpeg, com fila, histórico, opções avançadas e atualização automática. Use somente para conteúdo próprio ou cujo download você esteja autorizado a realizar.",
+      facts: ["Go", "yt-dlp", "FFmpeg", "Fila de downloads", "Conversão de formatos"],
+      link: "https://github.com/beemoon23/SnowDownloader/releases/latest",
+      linkLabel: "Ver releases do SnowDownloader"
+    },
+    snowshot: {
+      kicker: "MISSÃO 07 / PRODUTIVIDADE",
+      title: "SnowShot — Captura de tela",
+      description: "Aplicativo Windows para capturar regiões, monitores ou a janela ativa. Inclui atalhos globais, editor com setas, retângulos, destaque, desfoque, texto e numeração, além de bandeja do sistema e histórico de capturas.",
+      facts: ["Go", "Windows API", "Atalhos globais", "Editor de imagens", "Bandeja do sistema"],
+      link: "https://github.com/beemoon23/SnowShot/releases/latest",
+      linkLabel: "Ver releases do SnowShot"
+    },
     battery: {
       kicker: "MISSÃO 03 / WINDOWS",
       title: "BatteryTray — Monitor de bateria",
@@ -93,7 +125,8 @@ function openDetail(data, category) {
     fact.textContent = item;
     return fact;
   }));
-  dialogLink.href = data.link || "https://github.com/beemoon23";
+  dialogLink.href = data.link || "#";
+  dialogLink.hidden = !data.link;
   dialogLink.textContent = data.linkLabel || "Ver projetos no GitHub ↗";
   if (typeof detailDialog.showModal === "function") detailDialog.showModal();
   else detailDialog.setAttribute("open", "");
