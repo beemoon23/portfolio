@@ -318,3 +318,100 @@ body{
   main>*{display:none!important}
   main>.resume-print{display:block!important}
 }
+
+
+/* SoutoTech refresh — grafite, marfim e bronze; azul apenas como detalhe */
+:root{
+  --bg:#11110f;--panel:#1a1916;--line:rgba(205,190,160,.16);
+  --text:#f2eee5;--muted:#aaa397;--blue:#c4a878;--cyan:#a6b09a;--gold:#d0b27e;
+}
+body{background:radial-gradient(ellipse at 78% 0%,rgba(142,119,79,.13),transparent 38%),linear-gradient(180deg,#11110f 0%,#151512 52%,#10100e 100%)}
+.ambient-one{background:#8b7048;opacity:.11}.ambient-two{background:#69715c;opacity:.09}
+.site-header{background:rgba(17,17,15,.91);border-bottom-color:rgba(205,190,160,.17)}
+.brand-mark{border-color:rgba(208,178,126,.55);background:linear-gradient(145deg,#3a3022,#1b1915);box-shadow:inset 0 1px rgba(255,255,255,.08)}
+.brand-mark span,.accent{color:var(--gold)}
+.muted{color:#9b9487}
+.nav{color:#c1b9aa}.nav a:hover,.social-line a:hover{color:#fff2d9}
+.nav-cta{border-color:rgba(208,178,126,.48);background:rgba(208,178,126,.08);color:#f0e4ce}
+.nav-cta span{color:var(--gold)}
+.eyebrow{border-color:rgba(166,176,154,.25);background:rgba(45,49,39,.4);color:#c8cbbb}
+.gradient-text{background:linear-gradient(100deg,#e0c596,#aeb99f);-webkit-background-clip:text;background-clip:text;color:transparent}
+.button-primary{background:linear-gradient(180deg,#a98754,#795d38);border:1px solid rgba(226,198,151,.52);box-shadow:inset 0 1px rgba(255,255,255,.15),0 7px 24px rgba(99,72,37,.22);color:#fff8ec}
+.button-primary:hover{box-shadow:0 12px 32px rgba(99,72,37,.32)}
+.button-ghost{background:rgba(35,33,28,.58);border-color:rgba(205,190,160,.23);color:#e0d8c8}
+.button-ghost:hover{border-color:rgba(208,178,126,.65)}
+.visual-grid{background-image:linear-gradient(rgba(205,190,160,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(205,190,160,.055) 1px,transparent 1px)}
+.orbit{border-color:rgba(208,178,126,.18)}
+.character-panel{background:linear-gradient(145deg,#302a20 0%,#1c1a16 52%,#24221b 100%);border-color:rgba(208,178,126,.38);box-shadow:0 28px 80px rgba(0,0,0,.55),inset 0 1px rgba(255,255,255,.1),0 0 40px rgba(142,119,79,.08)}
+.character-emblem{border-color:rgba(208,178,126,.7);background:linear-gradient(145deg,#51432d,#29241b 65%,#171612)}
+.character-panel-top,.character-panel-bottom{color:#b5aa96}
+.character-label{color:#b6a17c}
+.section-kicker{color:#c4a878}
+.about-card,.career-entry{background:linear-gradient(145deg,#211f1a,#171714);border-color:rgba(205,190,160,.17)}
+.about-card:hover,.project-card:hover{border-color:rgba(208,178,126,.48)}
+.card-icon{color:#c4a878}
+.skills-panel{background:#171714;border-color:rgba(205,190,160,.17)}
+.skill-index{color:#c4a878}
+.tags span,.project-meta span{color:#c9c1b2;border-color:#403a30;background:#211f1a}
+.talent-node{background:linear-gradient(150deg,#30291f,#1b1a16 72%);border-color:rgba(205,190,160,.23)}
+.talent-node:hover,.talent-node:focus-visible{border-color:rgba(208,178,126,.7);box-shadow:0 12px 30px rgba(0,0,0,.3),0 0 20px rgba(208,178,126,.08)}
+.talent-icon,.achievement-icon{border-color:rgba(208,178,126,.55);background:linear-gradient(145deg,#51432d,#29241b);color:#e2c99b}
+.talent-node small{color:#b1a895}
+.achievement-card{background:linear-gradient(145deg,#26231d,#191916);border-color:rgba(205,190,160,.2)}
+.achievement-card small{color:#d0b27e}
+.achievement-state{color:#b7c0a6}
+.career-track:before{background:linear-gradient(90deg,transparent,rgba(208,178,126,.5),rgba(166,176,154,.4),transparent)}
+.career-marker{border-color:#29251d;background:#c4a878;box-shadow:0 0 0 1px rgba(208,178,126,.65),0 0 12px rgba(208,178,126,.2)}
+.career-entry p{color:#b8b0a2}
+.career-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:17px 0}
+.career-metrics span{padding:10px 8px;background:rgba(208,178,126,.07);border:1px solid rgba(208,178,126,.17);border-radius:4px}
+.career-metrics b{display:block;font:700 20px var(--font);color:#e2c99b}
+.career-metrics small{display:block;margin-top:3px;font-size:8px;line-height:1.5;color:#b7ad9c}
+.project-card{background:#191916;border-color:rgba(205,190,160,.17)}
+.project-state{color:#b9c5a8;border-color:rgba(166,176,154,.28);background:rgba(91,105,75,.12)}
+.art-luna{background:radial-gradient(ellipse at 50% 45%,#51432d,#211e18 55%,#151512)}
+.art-orb{border-color:#c7aa755c;box-shadow:0 0 55px rgba(190,151,86,.18),inset 0 0 35px rgba(190,151,86,.12)}
+.art-orb:before,.art-orb:after{border-color:#c7aa754d}
+.art-window{background:#211e18dd;border-color:#94784d80}
+.art-window span,.art-window small{color:#d0b27e}
+.art-net{background:radial-gradient(ellipse,#33392d,#171a16 70%)}
+.network-lines{background-image:linear-gradient(30deg,transparent 49.7%,#a6b09a5c 50%,transparent 50.3%),linear-gradient(150deg,transparent 49.7%,#a6b09a5c 50%,transparent 50.3%)}
+.network-node{background:#252b22;border-color:#a6b09a;color:#d4ddc8;box-shadow:0 0 22px rgba(166,176,154,.15)}
+.network-status{color:#c3cfb5}
+.art-battery{background:radial-gradient(ellipse,#393326,#171612 70%)}
+.battery-icon{border-color:#c4a878}.battery-icon:after{background:#c4a878}.battery-icon span{background:#c4a878}
+.battery-bar{background:#39352b}.battery-bar i{background:linear-gradient(90deg,#a98754,#a6b09a)}
+.art-enchant{background:radial-gradient(ellipse at 50% 45%,#3b3b30,#191916 70%)}
+.enchant-screen,.toolkit-window,.download-window,.shot-frame{border-color:rgba(208,178,126,.4);background:linear-gradient(145deg,rgba(49,43,32,.97),rgba(23,22,18,.98))}
+.enchant-screen span,.toolkit-window span,.download-window span,.shot-frame span{color:#d0b27e}
+.enchant-screen b,.toolkit-window b,.download-window b{color:#f0e8d9}
+.enchant-screen small,.toolkit-window small,.download-window small{color:#b6ad9c}
+.art-toolkit{background:radial-gradient(ellipse at 50% 50%,#3b3a2e,#171714 72%)}
+.toolkit-window>div i{border-color:rgba(166,176,154,.38);background:linear-gradient(145deg,#454735,#26281f)}
+.art-downloader{background:radial-gradient(ellipse at 50% 50%,#49402e,#191714 72%)}
+.download-progress{background:#40392d}.download-progress i{background:linear-gradient(90deg,#b18b56,#a6b09a)}
+.art-snowshot{background:radial-gradient(ellipse at 50% 50%,#3b4032,#171916 72%)}
+.shot-crop{border-color:rgba(166,176,154,.65);background:linear-gradient(135deg,#373b2d 0 48%,#24271e 48% 100%)}
+.shot-crop:after{border-color:#c1cbaa;box-shadow:0 0 16px rgba(166,176,154,.16)}
+.text-link{color:#d2b783}
+.contact-section{background:linear-gradient(110deg,#211e18,#171915);border-color:rgba(205,190,160,.18)}
+.contact-inner{padding-top:78px}
+.contact-layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(280px,.65fr);gap:55px;align-items:center;padding:8px 0 76px}
+.contact-content{padding:20px 0 0}
+.contact-overline,.contact-card-kicker{font:9px var(--mono);letter-spacing:1.5px;color:#c4a878}
+.contact-content h2{margin-top:15px}
+.contact-content p{max-width:690px;color:#b8b0a2;font-size:13px;line-height:1.95}
+.contact-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.contact-actions .button{gap:12px}
+.contact-card{padding:22px;background:linear-gradient(145deg,#2b261e,#1b1a16);border:1px solid rgba(208,178,126,.26);border-radius:7px;box-shadow:0 20px 55px rgba(0,0,0,.22)}
+.contact-card-kicker{display:block;margin-bottom:14px}
+.contact-card>a{display:grid;grid-template-columns:1fr auto;gap:4px 10px;padding:14px 0;border-bottom:1px solid rgba(205,190,160,.13)}
+.contact-card>a small,.contact-location small,.contact-focus>small{grid-column:1/-1;font:8px var(--mono);letter-spacing:1.2px;color:#a99a7e}
+.contact-card>a b,.contact-location b{font-size:11px;color:#eee5d5;overflow-wrap:anywhere}
+.contact-card>a>span{grid-column:2;grid-row:2;color:#c4a878}
+.contact-location{padding:15px 0;border-bottom:1px solid rgba(205,190,160,.13)}
+.contact-focus{padding-top:15px}.contact-focus .tags{margin-top:10px}
+.contact-focus .tags span{font-size:8px}
+@media(max-width:800px){.contact-layout{grid-template-columns:1fr;gap:28px}.contact-card{max-width:none}}
+@media(max-width:600px){.career-metrics{gap:5px}.career-metrics span{padding:8px 6px}.career-metrics b{font-size:17px}.career-metrics small{font-size:7px}.contact-layout{padding-bottom:58px}.contact-actions .button{width:100%;justify-content:space-between}}
+@media(prefers-reduced-motion:reduce){.career-entry,.contact-card{transition:none}}
