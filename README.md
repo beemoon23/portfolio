@@ -1,17 +1,48 @@
-# SoutoTech — Portfólio de Guilherme Souto
+# SoutoTech — Guilherme Souto
 
-Site pessoal responsivo em HTML, CSS e JavaScript puro, preparado para GitHub Pages.
+Portfólio profissional de **Guilherme Souto**, com foco em suporte e infraestrutura de TI, redes, automação e desenvolvimento de ferramentas.
 
-## Personalização pendente
-- Adicionar o LinkedIn quando o endereço profissional estiver definido.
-- Adicionar um e-mail profissional quando estiver definido.
-- Revisar as competências para refletir apenas conhecimentos reais.
-- Adicionar o repositório direto do BatteryTray quando publicado.
+🌐 **Portfólio:** https://beemoon23.github.io/portfolio/  
+💻 **GitHub:** https://github.com/beemoon23
 
-## Publicação pelo GitHub Pages
-1. Abra **Settings → Pages**.
-2. Em **Build and deployment**, selecione **Deploy from a branch**.
-3. Selecione `main` e a pasta `/(root)`, depois salve.
-4. O endereço publicado é `https://beemoon23.github.io/portfolio/`. A identidade pública do site é **SoutoTech**, de Guilherme Souto.
+## Sobre
 
-Não há dependências, etapa de build ou instalação necessária.
+Atuo com suporte e infraestrutura de TI em um ambiente de hotelaria e lazer, trabalhando com atendimento a usuários, conectividade, redes, equipamentos e sustentação de serviços. Também desenvolvo projetos próprios para automatizar processos, facilitar diagnósticos e resolver problemas do cotidiano tecnológico.
+
+## Áreas de atuação
+
+- **Suporte e operações:** atendimento, diagnóstico de hardware e software e sustentação de ambientes.
+- **Redes e infraestrutura:** TCP/IP, DNS, DHCP, Wi-Fi, conectividade e monitoramento.
+- **Automação e integrações:** JavaScript, Node.js, APIs REST e integração com GLPI.
+- **Ambientes e ferramentas:** Windows, Linux, Docker, Git e PowerShell.
+
+## Projetos em destaque
+
+| Projeto | Descrição |
+| --- | --- |
+| [Netwatch](https://github.com/beemoon23/netwatch) | Monitoramento de dispositivos, conectividade e serviços de rede. |
+| [SnowToolkit](https://github.com/beemoon23/SnowToolkit) | Caixa de ferramentas para diagnóstico e administração do Windows. |
+| [SnowDownloader](https://github.com/beemoon23/SnowDownloader) | Aplicativo desktop para downloads e conversão de mídia. |
+| [SnowShot](https://github.com/beemoon23/SnowShot) | Captura de tela e editor de marcações para Windows. |
+| [EnchantDesk](https://github.com/beemoon23/enchantdesk) | Projeto de suporte remoto com fluxo de consentimento. |
+| [BatteryTray](https://github.com/beemoon23/BatteryTray) | Experimento desktop para monitoramento de bateria de periféricos. |
+
+Também participo de projetos de automação e integração com GLPI, incluindo a **Luna**, assistente de atendimento via WhatsApp.
+
+## Tecnologias
+
+![JavaScript](https://img.shields.io/badge/JavaScript-language?style=flat-square&logo=javascript&logoColor=white&color=20232a)
+![Node.js](https://img.shields.io/badge/Node.js-runtime?style=flat-square&logo=nodedotjs&logoColor=white&color=43853d)
+![Go](https://img.shields.io/badge/Go-language?style=flat-square&logo=go&logoColor=white&color=00ADD8)
+![CSharp](https://img.shields.io/badge/C%23-.NET?style=flat-square&logo=dotnet&logoColor=white&color=512BD4)
+![Linux](https://img.shields.io/badge/Linux-systems?style=flat-square&logo=linux&logoColor=white&color=FCC624)
+![Docker](https://img.shields.io/badge/Docker-containers?style=flat-square&logo=docker&logoColor=white&color=2496ED)
+![Git](https://img.shields.io/badge/Git-versionamento?style=flat-square&logo=git&logoColor=white&color=F05032)
+
+## Portfólio
+
+Acesse o [SoutoTech](https://beemoon23.github.io/portfolio/) para conhecer minha trajetória, áreas de interesse e projetos.
+
+---
+
+*Construindo soluções práticas, aprendendo continuamente e conectando tecnologia a necessidades reais.*
