@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#68a8ff"/>
+      <stop offset="1" stop-color="#63e0d5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#080b12"/>
+  <circle cx="980" cy="180" r="120" fill="none" stroke="#5b9cff" stroke-opacity="0.5" stroke-width="2"/>
+  <circle cx="980" cy="180" r="86" fill="#5b9cff" opacity="0.9"/>
+  <circle cx="1010" cy="155" r="72" fill="#080b12"/>
+  <text x="80" y="150" font-family="Georgia, serif" font-size="28" letter-spacing="6" fill="#9daec8">SOUTOTECH</text>
+  <text x="80" y="280" font-family="Georgia, serif" font-size="96" font-weight="700" fill="#edf3ff">Guilherme Souto</text>
+  <text x="80" y="350" font-family="Arial, sans-serif" font-size="40" fill="url(#g)">TI, infraestrutura e automação</text>
+  <text x="80" y="440" font-family="Arial, sans-serif" font-size="28" fill="#8793a8">Suporte · Redes · GLPI · Luna · Netwatch · SnowToolkit</text>
+  <text x="80" y="540" font-family="Arial, sans-serif" font-size="24" fill="#5b9cff">beemoon23.github.io/portfolio</text>
+</svg>

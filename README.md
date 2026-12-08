@@ -25,9 +25,12 @@ Atuo com suporte e infraestrutura de TI em um ambiente de hotelaria e lazer, tra
 | [SnowDownloader](https://github.com/beemoon23/SnowDownloader) | Aplicativo desktop para downloads e conversão de mídia. |
 | [SnowShot](https://github.com/beemoon23/SnowShot) | Captura de tela e editor de marcações para Windows. |
 | [EnchantDesk](https://github.com/beemoon23/enchantdesk) | Projeto de suporte remoto com fluxo de consentimento. |
-| [BatteryTray](https://github.com/beemoon23/BatteryTray) | Experimento desktop para monitoramento de bateria de periféricos. |
+| [BatteryTray](https://github.com/beemoon23/BatteryTray) | Aplicativo desktop para monitoramento de bateria de periféricos no Windows. |
+| [Luna](https://github.com/vale-encantado/botglpiwhatsapp) | Assistente de atendimento via WhatsApp integrado ao GLPI (projeto interno, repositório privado). |
 
 Também participo de projetos de automação e integração com GLPI, incluindo a **Luna**, assistente de atendimento via WhatsApp.
+
+Também mantenho o **SnowTech Labs**, laboratório próprio de tecnologia em fase de fundação (SnowAI, SnowApps, SnowGames, SnowSystems, SnowCloud, SnowSecurity e SnowResearch).
 
 ## Tecnologias
 
