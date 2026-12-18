@@ -3,1057 +3,625 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="color-scheme" content="light dark" />
-    <meta name="description" content="Oi, eu sou o Guilherme Souto. Trabalho com suporte de TI, infraestrutura, redes e automação no Vale Encantado — e construo as ferramentas que uso no dia a dia." />
-    <meta name="theme-color" content="#0c0918" />
-    <meta name="robots" content="index,follow,max-image-preview:large" />
-    <link rel="canonical" href="https://beemoon23.github.io/portfolio/" />
+    <meta name="color-scheme" content="dark" />
+    <meta
+      name="description"
+      content="Guilherme Souto — TI, infraestrutura, redes e automação. Criador da Luna, bot WhatsApp/GLPI em produção, e de ferramentas como SnowDownloader, Netwatch e SnowToolkit."
+    />
+    <meta property="og:title" content="Guilherme Souto | SoutoTech" />
+    <meta
+      property="og:description"
+      content="Infraestrutura, redes e automação com resultado medido: GPON modernizada, 86 dispositivos monitorados e um bot em produção atendendo chamados todos os dias."
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:locale" content="pt_BR" />
-    <meta property="og:site_name" content="SoutoTech" />
-    <meta property="og:title" content="Guilherme Souto | SoutoTech — TI, infraestrutura e automação" />
-    <meta property="og:description" content="Oi, eu sou o Guilherme Souto. Trabalho com suporte de TI, infraestrutura, redes e automação no Vale Encantado — e construo as ferramentas que uso no dia a dia." />
-    <meta property="og:url" content="https://beemoon23.github.io/portfolio/" />
-    <meta property="og:image" content="https://beemoon23.github.io/portfolio/og-image.svg" />
-    <meta property="og:image:alt" content="Guilherme Souto | SoutoTech — TI, infraestrutura e automação" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Guilherme Souto | SoutoTech" />
-    <meta name="twitter:description" content="Suporte, infraestrutura, redes e automação de TI. Projetos e trajetória profissional." />
-    <meta name="twitter:image" content="https://beemoon23.github.io/portfolio/og-image.svg" />
-    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-    <link rel="apple-touch-icon" href="favicon.svg" />
     <title>Guilherme Souto | SoutoTech</title>
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Guilherme Souto",
-      "url": "https://beemoon23.github.io/portfolio/",
-      "email": "mailto:guisouto2310@gmail.com",
-      "telephone": "+55-11-95610-9352",
-      "address": {"@type": "PostalAddress", "addressLocality": "Mogi das Cruzes", "addressRegion": "SP", "addressCountry": "BR"},
-      "jobTitle": "Profissional de Suporte e Infraestrutura de TI",
-      "knowsAbout": ["Suporte técnico", "Infraestrutura de TI", "Redes", "TCP/IP", "DNS", "DHCP", "GLPI", "Node.js", "Automação", "Windows", "Linux"],
-      "sameAs": ["https://github.com/beemoon23", "https://www.linkedin.com/in/guilherme-souto-a01946247/"]
-    }
-    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Manrope:wght@300;400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Manrope:wght@300;400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
     <style>
-      /* ---------- Palette: noite de lua — violeta profundo, lavanda, prata ---------- */
       :root {
-        --bg: #0c0918;
-        --bg-soft: #120d24;
-        --surface: rgba(196, 181, 253, 0.05);
-        --line: rgba(196, 181, 253, 0.16);
-        --line-soft: rgba(196, 181, 253, 0.09);
-        --ink: #ede9f8;
-        --ink-soft: #c9c0e4;
-        --muted: #9d92c2;
-        --violet: #a78bfa;
-        --violet-deep: #7c6bd6;
-        --lavender: #c4b5fd;
-        --silver: #d9d4ea;
-        --moon: #f2edfd;
-        --glow: rgba(167, 139, 250, 0.22);
-        --star: rgba(237, 233, 248, 0.85);
-      }
-      @media (prefers-color-scheme: light) {
-        :root {
-          --bg: #f3f0fa;
-          --bg-soft: #ece7f7;
-          --surface: rgba(109, 91, 208, 0.05);
-          --line: rgba(76, 58, 160, 0.22);
-          --line-soft: rgba(76, 58, 160, 0.12);
-          --ink: #251c42;
-          --ink-soft: #453a6e;
-          --muted: #6f639b;
-          --violet: #6d5bd0;
-          --violet-deep: #5746b8;
-          --lavender: #7c6bd6;
-          --silver: #5746b8;
-          --moon: #5746b8;
-          --glow: rgba(124, 107, 214, 0.16);
-          --star: rgba(87, 70, 184, 0.5);
-        }
+        --bg: #0d0718;
+        --bg-2: #150b2b;
+        --ink: #f3eefc;
+        --ink-soft: #cfc3ea;
+        --ink-dim: #9d8fc4;
+        --violet: #8b5cf6;
+        --violet-soft: #b79cff;
+        --lilac: #d9ccff;
+        --aqua: #7fe7dc;
+        --glass: rgba(255, 255, 255, 0.055);
+        --glass-strong: rgba(255, 255, 255, 0.09);
+        --stroke: rgba(199, 178, 255, 0.22);
+        --radius: 28px;
+        --serif: "Cormorant Garamond", Georgia, serif;
+        --sans: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
       }
 
-      * { box-sizing: border-box; }
+      * { box-sizing: border-box; margin: 0; padding: 0; }
       html { scroll-behavior: smooth; }
       body {
-        margin: 0;
-        background: var(--bg);
+        font-family: var(--sans);
         color: var(--ink);
-        font-family: "Manrope", system-ui, -apple-system, sans-serif;
-        font-weight: 400;
-        line-height: 1.65;
-        -webkit-font-smoothing: antialiased;
-        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
-        overflow-x: hidden;
-      }
-      ::selection { background: var(--violet); color: #fff; }
-
-      .serif { font-family: "Cormorant Garamond", Georgia, serif; }
-
-      /* ---------- Entrada suave do hero (o restante da página está sempre visível) ---------- */
-      @keyframes rise {
-        from { opacity: 0; transform: translateY(14px); }
-        to { opacity: 1; transform: none; }
-      }
-      .hero .reveal { animation: rise 1.1s cubic-bezier(0.22, 1, 0.36, 1) both; }
-      .hero .reveal.d1 { animation-delay: 0.1s; }
-      .hero .reveal.d2 { animation-delay: 0.2s; }
-      .hero .reveal.d3 { animation-delay: 0.3s; }
-
-      /* Tons da lua (mais profundos no modo claro, pra não sumir no fundo) */
-      .moon-stop-a { stop-color: #fdfbff; }
-      .moon-stop-b { stop-color: #e6defc; }
-      .moon-stop-c { stop-color: #c4b5fd; }
-      @media (prefers-color-scheme: light) {
-        .moon-stop-a { stop-color: #cfc2f7; }
-        .moon-stop-b { stop-color: #a78bfa; }
-        .moon-stop-c { stop-color: #7c6bd6; }
-      }
-
-      /* ---------- Navegação ---------- */
-      header {
-        position: absolute;
-        inset: 0 0 auto 0;
-        z-index: 5;
-      }
-      .nav {
-        max-width: 1080px;
-        margin: 0 auto;
-        padding: 20px 28px;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 16px;
-      }
-      .brand {
-        font-family: "Cormorant Garamond", Georgia, serif;
-        font-size: 1.45rem;
-        font-weight: 500;
-        letter-spacing: 0.04em;
-        color: var(--ink);
-        text-decoration: none;
-        display: inline-flex;
-        align-items: center;
-        gap: 10px;
-        min-height: 40px;
-        white-space: nowrap;
-        flex: none;
-      }
-      .brand svg { flex: none; }
-      .nav-links { display: flex; gap: 4px; flex-wrap: wrap; }
-      .nav-links a {
-        color: var(--ink-soft);
-        text-decoration: none;
-        font-size: 0.92rem;
-        font-weight: 500;
-        letter-spacing: 0.02em;
-        padding: 10px 14px;
-        min-height: 40px;
-        display: inline-flex;
-        align-items: center;
-        white-space: nowrap;
-        border-radius: 999px;
-        transition: color 0.35s ease, background 0.35s ease;
-      }
-      .nav-links a:hover { color: var(--ink); background: var(--surface); }
-
-      /* ---------- Hero / céu ---------- */
-      .hero {
-        position: relative;
-        overflow: hidden;
         background:
-          radial-gradient(1100px 520px at 78% -10%, var(--glow), transparent 62%),
-          radial-gradient(700px 500px at 8% 110%, rgba(124, 107, 214, 0.1), transparent 60%),
-          linear-gradient(180deg, var(--bg-soft), var(--bg) 78%);
+          radial-gradient(1100px 700px at 85% -10%, rgba(139, 92, 246, 0.35), transparent 60%),
+          radial-gradient(900px 650px at -15% 30%, rgba(90, 60, 190, 0.28), transparent 60%),
+          radial-gradient(800px 600px at 110% 75%, rgba(127, 231, 220, 0.10), transparent 60%),
+          linear-gradient(180deg, var(--bg-2), var(--bg) 45%, #0a0514);
+        min-height: 100vh;
+        overflow-x: hidden;
+        line-height: 1.6;
       }
-      .stars { position: absolute; inset: 0; pointer-events: none; }
-      .star {
-        position: absolute;
-        border-radius: 50%;
-        background: var(--star);
-        animation: twinkle var(--tw, 5s) ease-in-out infinite;
-      }
-      @keyframes twinkle {
-        0%, 100% { opacity: 0.15; }
-        50% { opacity: 0.9; }
-      }
-      .moon-wrap {
-        position: absolute;
-        top: clamp(84px, 13vh, 150px);
-        right: clamp(20px, 9vw, 130px);
-        width: clamp(92px, 15vw, 168px);
-        aspect-ratio: 1;
-        pointer-events: none;
-        will-change: transform;
-      }
-      .moon-halo {
-        position: absolute;
-        inset: -70%;
-        border-radius: 50%;
-        background: radial-gradient(circle, var(--glow) 0%, transparent 62%);
-        animation: breathe 7s ease-in-out infinite;
-      }
-      @keyframes breathe {
-        0%, 100% { opacity: 0.75; transform: scale(1); }
-        50% { opacity: 1; transform: scale(1.06); }
-      }
-      .moon-wrap svg { position: relative; width: 100%; height: 100%; display: block; }
 
-      .hero {
-        min-height: 100svh;
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
+      /* ---------- céu: estrelas, lua, bolhas ---------- */
+      .sky { position: fixed; inset: 0; pointer-events: none; z-index: 0; overflow: hidden; }
+      .star {
+        position: absolute; border-radius: 50%; background: #e9e2ff;
+        opacity: 0.55; animation: twinkle 4s ease-in-out infinite;
       }
-      .hero-inner {
-        position: relative;
-        z-index: 2;
-        width: 100%;
-        max-width: 1160px;
-        margin: 0 auto;
-        padding: clamp(120px, 16vh, 170px) 28px clamp(64px, 9vh, 96px);
-        display: grid;
-        grid-template-columns: 1.12fr 0.88fr;
-        gap: clamp(36px, 6vw, 84px);
-        align-items: center;
+      @keyframes twinkle { 0%, 100% { opacity: 0.2; } 50% { opacity: 0.85; } }
+      .moon {
+        position: absolute; top: -70px; right: 6vw; width: 210px; height: 210px;
+        border-radius: 50%;
+        background: radial-gradient(circle at 38% 34%, #fdfaff, #e4d8ff 45%, #b79cff 78%, rgba(139, 92, 246, 0.25));
+        box-shadow: 0 0 90px 30px rgba(183, 156, 255, 0.35), inset -22px -14px 44px rgba(90, 60, 190, 0.35);
+        opacity: 0.9;
       }
-      .hero-intro {
-        font-family: "Cormorant Garamond", Georgia, serif;
-        font-style: italic;
-        font-weight: 400;
-        font-size: clamp(1.5rem, 2.6vw, 1.9rem);
-        color: var(--violet);
-        margin: 0 0 6px;
-        line-height: 1;
+      .bubble {
+        position: absolute; bottom: -60px; border-radius: 50%;
+        background: radial-gradient(circle at 32% 28%, rgba(255,255,255,0.75), rgba(183,156,255,0.16) 45%, rgba(127,231,220,0.08) 75%, transparent);
+        border: 1px solid rgba(217, 204, 255, 0.25);
+        animation: rise linear infinite;
       }
+      @keyframes rise {
+        from { transform: translateY(0) translateX(0); opacity: 0; }
+        12% { opacity: 0.7; }
+        to { transform: translateY(-115vh) translateX(4vw); opacity: 0; }
+      }
+
+      main, header, footer { position: relative; z-index: 1; }
+      .wrap { width: min(1120px, 92vw); margin: 0 auto; }
+
+      /* ---------- navegação ---------- */
+      header {
+        position: sticky; top: 14px; z-index: 20;
+        width: min(1120px, 94vw); margin: 14px auto 0;
+      }
+      nav {
+        display: flex; align-items: center; justify-content: space-between; gap: 16px;
+        padding: 12px 22px; border-radius: 999px;
+        background: linear-gradient(180deg, rgba(255,255,255,0.13), rgba(255,255,255,0.04));
+        border: 1px solid var(--stroke);
+        backdrop-filter: blur(16px) saturate(1.4);
+        -webkit-backdrop-filter: blur(16px) saturate(1.4);
+        box-shadow: 0 18px 44px rgba(5, 2, 16, 0.45), inset 0 1px 0 rgba(255,255,255,0.35);
+      }
+      .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: 0.02em; color: var(--ink); text-decoration: none; }
+      .brand .orb {
+        width: 26px; height: 26px; border-radius: 50%;
+        background: radial-gradient(circle at 34% 30%, #fff, var(--lilac) 40%, var(--violet) 80%);
+        box-shadow: 0 0 18px rgba(183, 156, 255, 0.8), inset 0 -4px 8px rgba(60, 30, 130, 0.55);
+      }
+      .nav-links { display: flex; gap: 4px; flex-wrap: wrap; justify-content: flex-end; }
+      .nav-links a {
+        color: var(--ink-soft); text-decoration: none; font-size: 0.92rem; font-weight: 600;
+        padding: 7px 14px; border-radius: 999px; transition: all 0.25s ease;
+      }
+      .nav-links a:hover { color: #fff; background: rgba(183, 156, 255, 0.18); box-shadow: inset 0 1px 0 rgba(255,255,255,0.3); }
+
+      /* ---------- hero ---------- */
+      .hero { padding: clamp(56px, 10vh, 110px) 0 40px; }
+      .eyebrow {
+        display: inline-flex; align-items: center; gap: 9px;
+        padding: 8px 16px; border-radius: 999px; font-size: 0.85rem; font-weight: 700;
+        letter-spacing: 0.14em; text-transform: uppercase; color: var(--lilac);
+        background: linear-gradient(180deg, rgba(255,255,255,0.14), rgba(255,255,255,0.03));
+        border: 1px solid var(--stroke);
+        box-shadow: inset 0 1px 0 rgba(255,255,255,0.35);
+      }
+      .eyebrow .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--aqua); box-shadow: 0 0 12px var(--aqua); }
       h1 {
-        font-family: "Cormorant Garamond", Georgia, serif;
-        font-weight: 500;
-        font-size: clamp(4.6rem, 10.5vw, 8.6rem);
-        line-height: 0.88;
-        letter-spacing: -0.015em;
-        margin: 0 0 22px;
+        font-family: var(--serif); font-weight: 500;
+        font-size: clamp(3.6rem, 11vw, 8.2rem);
+        line-height: 0.98; letter-spacing: -0.01em; margin: 26px 0 8px;
       }
-      h1 .first { display: block; font-weight: 500; }
-      h1 em {
-        display: block;
-        font-style: italic;
-        font-weight: 300;
-        color: var(--lavender);
-        margin-left: 0.08em;
+      h1 .name {
+        background: linear-gradient(100deg, #fff 15%, var(--lilac) 45%, var(--violet-soft) 75%, var(--aqua) 115%);
+        -webkit-background-clip: text; background-clip: text; color: transparent;
       }
       .hero-role {
-        font-size: 1.02rem;
-        font-weight: 600;
-        letter-spacing: 0.01em;
+        font-family: var(--serif); font-style: italic; font-weight: 400;
+        font-size: clamp(1.5rem, 3.6vw, 2.3rem); color: var(--ink-soft); margin-bottom: 22px;
+      }
+      .hero-lead { max-width: 640px; font-size: clamp(1.02rem, 1.6vw, 1.15rem); color: var(--ink-soft); }
+      .hero-lead strong { color: #fff; }
+      .hero-cta { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 34px; }
+      .btn {
+        display: inline-flex; align-items: center; gap: 9px;
+        padding: 15px 30px; border-radius: 999px; text-decoration: none;
+        font-weight: 800; font-size: 1rem; transition: transform 0.2s ease, box-shadow 0.25s ease;
+      }
+      .btn:hover { transform: translateY(-2px); }
+      .btn-primary {
+        color: #1c0f3d;
+        background: linear-gradient(180deg, #efe8ff, var(--violet-soft) 55%, var(--violet));
+        box-shadow: 0 16px 38px rgba(139, 92, 246, 0.45), inset 0 2px 0 rgba(255,255,255,0.85), inset 0 -8px 16px rgba(70, 35, 160, 0.35);
+      }
+      .btn-ghost {
         color: var(--ink);
-        margin: 0 0 16px;
-        display: flex;
-        align-items: center;
-        gap: 12px;
+        background: linear-gradient(180deg, rgba(255,255,255,0.14), rgba(255,255,255,0.03));
+        border: 1px solid var(--stroke);
+        box-shadow: inset 0 1px 0 rgba(255,255,255,0.35);
+        backdrop-filter: blur(10px);
       }
-      .hero-role::before {
-        content: "";
-        width: 28px;
-        height: 1px;
-        background: var(--violet);
-        flex: none;
-      }
-      .hero-lede {
-        max-width: 520px;
-        font-size: 1.13rem;
-        font-weight: 300;
-        line-height: 1.7;
-        color: var(--ink-soft);
-        margin: 0 0 34px;
-      }
-      .hero-lede strong { color: var(--ink); font-weight: 600; }
-      .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 36px; }
-      .hero-meta {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 8px 22px;
-        padding-top: 22px;
-        border-top: 1px solid var(--line-soft);
-        color: var(--muted);
-        font-size: 0.92rem;
-      }
-      .hero-meta span { display: inline-flex; align-items: center; gap: 8px; }
-      .hero-meta i { width: 5px; height: 5px; border-radius: 50%; background: var(--violet); display: inline-block; flex: none; }
 
-      /* Retrato tipográfico — presença sem foto inventada */
-      .portrait {
-        position: relative;
-        border-radius: 999px 999px 24px 24px;
-        border: 1px solid var(--line);
-        background:
-          radial-gradient(420px 300px at 50% 0%, var(--glow), transparent 70%),
-          linear-gradient(180deg, rgba(124,107,214,0.16), rgba(124,107,214,0.03) 55%, var(--surface));
-        padding: 44px 30px 30px;
-        text-align: center;
-        overflow: hidden;
+      /* ---------- vidro (cards) ---------- */
+      .glass {
+        background: linear-gradient(165deg, rgba(255,255,255,0.11), rgba(255,255,255,0.03) 55%, rgba(139,92,246,0.07));
+        border: 1px solid var(--stroke);
+        border-radius: var(--radius);
+        box-shadow: 0 24px 54px rgba(5, 2, 16, 0.42), inset 0 1px 0 rgba(255,255,255,0.32);
+        backdrop-filter: blur(14px) saturate(1.35);
+        -webkit-backdrop-filter: blur(14px) saturate(1.35);
       }
-      .portrait::after {
-        content: "SOUTO";
-        position: absolute;
-        left: 50%;
-        bottom: 118px;
-        transform: translateX(-50%);
-        font-family: "Cormorant Garamond", Georgia, serif;
-        font-size: 5.2rem;
-        letter-spacing: 0.18em;
-        color: var(--ink);
-        opacity: 0.045;
-        white-space: nowrap;
+
+      /* ---------- números ---------- */
+      .stats {
+        display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px;
+        margin: 54px 0 10px;
+      }
+      .stat { padding: 28px 24px 24px; border-radius: 34px 34px 34px 12px; }
+      .stat:nth-child(even) { border-radius: 34px 34px 12px 34px; transform: translateY(14px); }
+      .stat .num {
+        font-family: var(--serif); font-size: clamp(2.5rem, 4.6vw, 3.5rem); font-weight: 600; line-height: 1;
+        background: linear-gradient(120deg, #fff, var(--violet-soft));
+        -webkit-background-clip: text; background-clip: text; color: transparent;
+      }
+      .stat .label { margin-top: 10px; color: var(--ink-soft); font-size: 0.95rem; font-weight: 600; }
+      .stat .label span { color: var(--ink-dim); font-weight: 500; display: block; font-size: 0.87rem; margin-top: 2px; }
+
+      /* ---------- seções ---------- */
+      section { padding: clamp(64px, 10vh, 110px) 0 10px; }
+      .kicker {
+        font-size: 0.82rem; font-weight: 800; letter-spacing: 0.22em; text-transform: uppercase;
+        color: var(--aqua); margin-bottom: 12px;
+      }
+      h2 {
+        font-family: var(--serif); font-weight: 500;
+        font-size: clamp(2.4rem, 5.6vw, 3.9rem); line-height: 1.06; margin-bottom: 18px;
+      }
+      h2 em { font-style: italic; color: var(--violet-soft); }
+      .section-lead { max-width: 680px; color: var(--ink-soft); font-size: 1.06rem; margin-bottom: 38px; }
+
+      .about-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 22px; align-items: stretch; }
+      .about-card { padding: clamp(28px, 4vw, 44px); border-radius: 40px 40px 40px 14px; }
+      .about-card p { color: var(--ink-soft); font-size: 1.05rem; margin-bottom: 16px; }
+      .about-card p strong { color: #fff; }
+      .about-card p:last-child { margin-bottom: 0; }
+      .facts { padding: clamp(28px, 4vw, 40px); border-radius: 40px 14px 40px 40px; display: flex; flex-direction: column; gap: 20px; justify-content: center; }
+      .fact { display: flex; gap: 14px; align-items: flex-start; }
+      .fact .ico {
+        flex: 0 0 auto; width: 42px; height: 42px; border-radius: 50%;
+        display: grid; place-items: center; font-size: 1.05rem;
+        background: radial-gradient(circle at 32% 28%, rgba(255,255,255,0.5), rgba(139,92,246,0.35) 70%);
+        border: 1px solid var(--stroke);
+        box-shadow: inset 0 1px 0 rgba(255,255,255,0.5), 0 8px 20px rgba(5,2,16,0.35);
+      }
+      .fact b { display: block; color: #fff; font-size: 1rem; }
+      .fact span { color: var(--ink-dim); font-size: 0.93rem; }
+
+      /* ---------- impacto ---------- */
+      .impact { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+      .impact-card { padding: 32px 28px; border-radius: 36px 36px 14px 36px; transition: transform 0.3s ease; }
+      .impact-card:nth-child(2) { border-radius: 36px 14px 36px 36px; transform: translateY(16px); }
+      .impact-card:nth-child(3) { border-radius: 14px 36px 36px 36px; }
+      .impact-card:hover { transform: translateY(-5px); }
+      .impact-card:nth-child(2):hover { transform: translateY(11px); }
+      .impact-card .tag {
+        display: inline-block; padding: 5px 13px; border-radius: 999px; font-size: 0.78rem;
+        font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--lilac);
+        background: rgba(139, 92, 246, 0.22); border: 1px solid var(--stroke); margin-bottom: 16px;
+      }
+      .impact-card h3 { font-family: var(--serif); font-size: 1.65rem; font-weight: 600; line-height: 1.15; margin-bottom: 10px; }
+      .impact-card p { color: var(--ink-soft); font-size: 0.98rem; }
+      .impact-card p strong { color: var(--aqua); }
+
+      /* ---------- projetos ---------- */
+      .case {
+        padding: clamp(32px, 5vw, 56px); border-radius: 48px 48px 48px 16px;
+        display: grid; grid-template-columns: 1.35fr 1fr; gap: clamp(24px, 4vw, 52px);
+        margin-bottom: 22px; position: relative; overflow: hidden;
+      }
+      .case::before {
+        content: ""; position: absolute; width: 420px; height: 420px; border-radius: 50%;
+        right: -140px; top: -180px;
+        background: radial-gradient(circle, rgba(183,156,255,0.4), transparent 65%);
         pointer-events: none;
       }
-      .portrait-moon { display: flex; justify-content: center; margin-bottom: 18px; }
-      .portrait-mono {
-        font-family: "Cormorant Garamond", Georgia, serif;
-        font-size: clamp(5.5rem, 10vw, 7.5rem);
-        line-height: 0.9;
-        font-weight: 500;
-        color: var(--ink);
+      .case h3 { font-family: var(--serif); font-size: clamp(2.2rem, 4.6vw, 3.3rem); font-weight: 600; line-height: 1.05; margin: 10px 0 14px; }
+      .case p { color: var(--ink-soft); font-size: 1.04rem; margin-bottom: 14px; max-width: 560px; }
+      .case p strong { color: #fff; }
+      .badge-prod {
+        display: inline-flex; align-items: center; gap: 8px; padding: 6px 15px; border-radius: 999px;
+        font-size: 0.8rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase;
+        color: #0c2b28; background: linear-gradient(180deg, #c9fff6, var(--aqua));
+        box-shadow: inset 0 1px 0 rgba(255,255,255,0.9), 0 8px 22px rgba(127,231,220,0.3);
       }
-      .portrait-mono em { font-style: italic; font-weight: 300; color: var(--lavender); }
-      .portrait-name {
-        font-family: "Cormorant Garamond", Georgia, serif;
-        font-size: 1.85rem;
-        font-weight: 500;
-        line-height: 1.1;
-        margin: 16px 0 6px;
+      .case-features { display: flex; flex-direction: column; gap: 12px; justify-content: center; position: relative; }
+      .case-features li {
+        list-style: none; padding: 15px 20px; border-radius: 20px 20px 20px 6px;
+        background: linear-gradient(180deg, rgba(255,255,255,0.1), rgba(255,255,255,0.03));
+        border: 1px solid var(--stroke); color: var(--ink-soft); font-size: 0.96rem;
+        box-shadow: inset 0 1px 0 rgba(255,255,255,0.28);
       }
-      .portrait-detail {
-        color: var(--muted);
-        font-size: 0.92rem;
-        line-height: 1.55;
-        margin: 0 auto 20px;
-        max-width: 260px;
-      }
-      .portrait-quote {
-        border-top: 1px solid var(--line-soft);
-        padding-top: 18px;
-        margin: 0;
-        font-family: "Cormorant Garamond", Georgia, serif;
-        font-style: italic;
-        font-size: 1.22rem;
-        line-height: 1.45;
-        color: var(--ink-soft);
-      }
-      .signature {
-        font-family: "Cormorant Garamond", Georgia, serif;
-        font-style: italic;
-        font-size: 1.6rem;
-        color: var(--lavender);
-        margin-top: 10px;
-        display: block;
-        transform: rotate(-2deg);
-      }
-      .btn {
-        display: inline-flex;
-        align-items: center;
-        gap: 9px;
-        min-height: 48px;
-        padding: 12px 26px;
-        border-radius: 999px;
-        font-size: 0.97rem;
-        font-weight: 600;
-        text-decoration: none;
-        transition: background 0.35s ease, color 0.35s ease, border-color 0.35s ease, transform 0.35s ease;
-      }
-      .btn-solid {
-        background: var(--violet-deep);
-        color: #fff;
-      }
-      .btn-solid:hover { background: var(--violet); transform: translateY(-1px); }
-      .btn-ghost {
-        border: 1px solid var(--line);
-        color: var(--ink);
-        background: transparent;
-      }
-      .btn-ghost:hover { border-color: var(--violet); color: var(--lavender); transform: translateY(-1px); }
+      .case-features li b { color: #fff; }
 
-      /* ---------- Seções ---------- */
-      main { position: relative; }
-      section {
-        max-width: 1080px;
-        margin: 0 auto;
-        padding: clamp(64px, 10vh, 110px) 28px 0;
-      }
-      .section-head { margin-bottom: 38px; }
-      h2 {
-        font-family: "Cormorant Garamond", Georgia, serif;
-        font-weight: 500;
-        font-size: clamp(2.4rem, 5.5vw, 3.4rem);
-        line-height: 1.05;
-        margin: 0 0 10px;
-      }
-      h2 em { font-style: italic; font-weight: 300; color: var(--lavender); }
-      .manifesto {
-        max-width: 880px;
-        text-align: center;
-        padding-top: clamp(72px, 11vh, 120px);
-      }
-      .manifesto blockquote {
-        margin: 0;
-        font-family: "Cormorant Garamond", Georgia, serif;
-        font-size: clamp(1.95rem, 4.6vw, 3.15rem);
-        line-height: 1.22;
-        font-weight: 400;
-        color: var(--ink);
-      }
-      .manifesto blockquote em { color: var(--lavender); font-weight: 300; }
-      .manifesto figcaption {
-        margin-top: 20px;
-        color: var(--muted);
-        font-size: 0.95rem;
-      }
-      .section-sub {
-        color: var(--muted);
-        font-weight: 300;
-        font-size: 1.02rem;
-        max-width: 620px;
-        margin: 0;
-      }
-      .rule {
-        width: 54px;
-        height: 1px;
-        background: linear-gradient(90deg, var(--violet), transparent);
-        margin-bottom: 22px;
-      }
-
-      .about-grid {
-        display: grid;
-        grid-template-columns: 1.5fr 1fr;
-        gap: clamp(28px, 5vw, 64px);
-        align-items: start;
-      }
-      .about-grid p {
-        margin: 0 0 18px;
-        color: var(--ink-soft);
-        font-weight: 300;
-        font-size: 1.05rem;
-      }
-      .about-grid p strong { color: var(--ink); font-weight: 600; }
-      .focus-list { list-style: none; margin: 6px 0 0; padding: 0; }
-      .focus-list li {
-        display: flex;
-        align-items: baseline;
-        gap: 12px;
-        padding: 13px 2px;
-        border-bottom: 1px solid var(--line-soft);
-        color: var(--ink-soft);
-        font-size: 0.99rem;
-      }
-      .focus-list li:first-child { border-top: 1px solid var(--line-soft); }
-      .focus-list .dot {
-        width: 5px; height: 5px; border-radius: 50%;
-        background: var(--violet);
-        flex: none;
-        transform: translateY(-2px);
-      }
-
-      /* ---------- Trajetória & números ---------- */
-      .role-block {
-        border-top: 1px solid var(--line);
-        padding-top: 34px;
-        display: grid;
-        grid-template-columns: 220px 1fr;
-        gap: clamp(20px, 4vw, 56px);
-      }
-      .role-when {
-        color: var(--muted);
-        font-size: 0.92rem;
-        font-weight: 500;
-        letter-spacing: 0.03em;
-        padding-top: 6px;
-      }
-      .role-body h3 {
-        font-family: "Cormorant Garamond", Georgia, serif;
-        font-size: 1.7rem;
-        font-weight: 500;
-        margin: 0 0 4px;
-      }
-      .role-body .where { color: var(--violet); font-weight: 600; font-size: 0.98rem; margin: 0 0 14px; }
-      .role-body p { color: var(--ink-soft); font-weight: 300; margin: 0; max-width: 640px; }
-
-      .metrics {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: clamp(20px, 4vw, 48px);
-        margin-top: 52px;
-        padding: 40px clamp(4px, 2vw, 24px);
-        border-top: 1px solid var(--line-soft);
-        border-bottom: 1px solid var(--line-soft);
-      }
-      .metric .num {
-        font-family: "Cormorant Garamond", Georgia, serif;
-        font-size: clamp(2.6rem, 6vw, 3.8rem);
-        font-weight: 400;
-        line-height: 1;
-        color: var(--ink);
-        display: block;
-        margin-bottom: 10px;
-      }
-      .metric .num span { color: var(--violet); }
-      .metric p { margin: 0; color: var(--muted); font-size: 0.94rem; font-weight: 400; max-width: 230px; }
-
-      /* ---------- Projetos ---------- */
-      .featured {
-        position: relative;
-        border: 1px solid var(--line);
-        border-radius: 20px;
-        padding: clamp(28px, 5vw, 48px);
-        background:
-          radial-gradient(560px 260px at 88% -20%, var(--glow), transparent 65%),
-          var(--surface);
-        overflow: hidden;
-        margin-bottom: 18px;
-      }
-      .featured .tag {
-        display: inline-block;
-        color: var(--lavender);
-        border: 1px solid var(--line);
-        border-radius: 999px;
-        padding: 5px 14px;
-        font-size: 0.8rem;
-        font-weight: 600;
-        letter-spacing: 0.08em;
-        text-transform: uppercase;
-        margin-bottom: 18px;
-      }
-      .featured h3 {
-        font-family: "Cormorant Garamond", Georgia, serif;
-        font-size: clamp(2.2rem, 5vw, 3.1rem);
-        font-weight: 500;
-        margin: 0 0 12px;
-      }
-      .featured p { color: var(--ink-soft); font-weight: 300; max-width: 620px; margin: 0 0 14px; font-size: 1.03rem; }
-      .featured .note { color: var(--muted); font-size: 0.9rem; margin: 0; }
-
-      .project-list { list-style: none; margin: 0; padding: 0; }
-      .project-list li { border-bottom: 1px solid var(--line-soft); }
-      .project-list li:first-child { border-top: 1px solid var(--line-soft); }
+      .projects { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
       .project {
-        display: grid;
-        grid-template-columns: 44px 1fr auto;
-        gap: clamp(14px, 3vw, 30px);
-        align-items: baseline;
-        padding: 26px 10px;
-        text-decoration: none;
-        color: inherit;
-        border-radius: 10px;
-        transition: background 0.4s ease;
+        padding: 30px 28px; display: flex; flex-direction: column;
+        border-radius: 36px 14px 36px 36px; transition: transform 0.3s ease;
+        text-decoration: none; color: inherit;
       }
-      a.project:hover { background: var(--surface); }
-      .project .idx {
-        font-family: "Cormorant Garamond", Georgia, serif;
-        font-style: italic;
-        color: var(--muted);
-        font-size: 1.05rem;
+      .project:nth-child(2) { border-radius: 14px 36px 36px 36px; transform: translateY(16px); }
+      .project:nth-child(3) { border-radius: 36px 36px 36px 14px; }
+      .project:hover { transform: translateY(-5px); }
+      .project:nth-child(2):hover { transform: translateY(11px); }
+      .project .orb {
+        width: 54px; height: 54px; border-radius: 50%; margin-bottom: 18px;
+        display: grid; place-items: center; font-size: 1.35rem;
+        background: radial-gradient(circle at 32% 26%, rgba(255,255,255,0.75), rgba(183,156,255,0.4) 55%, rgba(139,92,246,0.35));
+        border: 1px solid var(--stroke);
+        box-shadow: inset 0 2px 0 rgba(255,255,255,0.6), inset 0 -8px 14px rgba(70,35,160,0.4), 0 12px 26px rgba(5,2,16,0.4);
       }
-      .project h3 {
-        font-family: "Cormorant Garamond", Georgia, serif;
-        font-size: 1.65rem;
-        font-weight: 500;
-        margin: 0 0 4px;
-        transition: color 0.35s ease;
-      }
-      a.project:hover h3 { color: var(--lavender); }
-      .project p { margin: 0; color: var(--muted); font-weight: 300; font-size: 0.98rem; max-width: 560px; }
-      .project .kind {
-        color: var(--muted);
-        font-size: 0.82rem;
-        font-weight: 600;
-        letter-spacing: 0.07em;
-        text-transform: uppercase;
-        white-space: nowrap;
-        padding-top: 8px;
-      }
-      .project .arrow {
-        display: inline-block;
-        color: var(--violet);
-        transition: transform 0.35s ease;
-      }
-      a.project:hover .arrow { transform: translate(2px, -2px); }
+      .project h3 { font-family: var(--serif); font-size: 1.8rem; font-weight: 600; margin-bottom: 8px; }
+      .project p { color: var(--ink-soft); font-size: 0.97rem; flex: 1; }
+      .project .meta { margin-top: 18px; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+      .project .stack { color: var(--ink-dim); font-size: 0.85rem; font-weight: 700; letter-spacing: 0.04em; }
+      .project .go { color: var(--aqua); font-weight: 800; font-size: 0.92rem; white-space: nowrap; }
 
-      /* ---------- SnowTech Labs ---------- */
-      .labs {
-        text-align: left;
-        border-top: 1px solid var(--line-soft);
-        padding-top: 40px;
-        display: grid;
-        grid-template-columns: 1fr auto;
-        gap: 24px;
-        align-items: center;
+      /* ---------- habilidades ---------- */
+      .skills { display: flex; flex-wrap: wrap; gap: 12px; }
+      .skill {
+        padding: 13px 24px; border-radius: 999px; font-weight: 700; font-size: 0.98rem; color: var(--ink);
+        background: linear-gradient(180deg, rgba(255,255,255,0.14), rgba(255,255,255,0.03));
+        border: 1px solid var(--stroke);
+        box-shadow: inset 0 1px 0 rgba(255,255,255,0.35), 0 10px 24px rgba(5,2,16,0.3);
+        transition: transform 0.2s ease;
       }
-      .labs h3 {
-        font-family: "Cormorant Garamond", Georgia, serif;
-        font-size: 1.9rem;
-        font-weight: 500;
-        margin: 0 0 8px;
-      }
-      .labs p { margin: 0; color: var(--muted); font-weight: 300; max-width: 560px; }
-      .labs a {
-        color: var(--lavender);
-        text-decoration: none;
-        font-weight: 600;
-        font-size: 0.97rem;
-        white-space: nowrap;
-        display: inline-flex;
-        align-items: center;
-        gap: 8px;
-        min-height: 44px;
-        padding: 8px 4px;
-      }
-      .labs a:hover { color: var(--ink); }
-      .labs-links { display: flex; flex-direction: column; align-items: flex-end; gap: 2px; }
-      .labs-links a.secondary { color: var(--muted); font-weight: 500; font-size: 0.9rem; }
-      .labs-links a.secondary:hover { color: var(--ink); }
+      .skill:hover { transform: translateY(-3px) rotate(-1deg); }
+      .skill.hot { background: linear-gradient(180deg, #efe8ff, var(--violet-soft)); color: #24104f; }
 
-      /* ---------- Rodapé / contato ---------- */
-      footer {
-        max-width: 1080px;
-        margin: 0 auto;
-        padding: clamp(70px, 11vh, 120px) 28px 54px;
-        text-align: center;
+      /* ---------- contato ---------- */
+      .contact {
+        text-align: center; padding: clamp(52px, 8vw, 84px) clamp(24px, 6vw, 72px);
+        border-radius: 56px 56px 56px 18px; margin-bottom: 30px; position: relative; overflow: hidden;
       }
-      footer .moon-small { margin-bottom: 26px; opacity: 0.9; }
-      footer h2 { margin-bottom: 14px; }
-      footer p { color: var(--muted); font-weight: 300; max-width: 480px; margin: 0 auto 34px; }
-      .contact-links { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
-      .contact-details {
-        max-width: 560px;
-        margin: 0 auto 30px;
-        text-align: left;
-        border-top: 1px solid var(--line-soft);
+      .contact::before {
+        content: ""; position: absolute; width: 520px; height: 520px; border-radius: 50%;
+        left: 50%; top: -320px; transform: translateX(-50%);
+        background: radial-gradient(circle, rgba(183,156,255,0.45), transparent 65%);
+        pointer-events: none;
       }
-      .contact-details a {
-        display: flex;
-        justify-content: space-between;
-        align-items: baseline;
-        gap: 18px;
-        padding: 15px 6px;
-        border-bottom: 1px solid var(--line-soft);
-        color: var(--ink-soft);
-        text-decoration: none;
-        transition: color 0.3s ease, background 0.3s ease;
-        border-radius: 4px;
-      }
-      .contact-details a:hover { color: var(--ink); background: var(--surface); }
-      .contact-details .label {
-        color: var(--muted);
-        font-size: 0.82rem;
-        font-weight: 600;
-        letter-spacing: 0.07em;
-        text-transform: uppercase;
-        flex: none;
-        padding-top: 1px;
-      }
-      .contact-details .value {
-        font-weight: 500;
-        font-size: 0.99rem;
-        text-align: right;
-        overflow-wrap: anywhere;
-      }
-      .contact-details .value .arrow { color: var(--violet); font-size: 0.9em; }
-      .fineprint {
-        margin-top: 64px;
-        padding-top: 24px;
-        border-top: 1px solid var(--line-soft);
-        color: var(--muted);
-        font-size: 0.85rem;
-        display: flex;
-        justify-content: space-between;
-        gap: 14px;
-        flex-wrap: wrap;
-      }
-      .fineprint a { color: var(--muted); text-decoration: none; padding: 6px 2px; min-height: 32px; display: inline-flex; align-items: center; }
-      .fineprint a:hover { color: var(--ink); }
+      .contact h2 { margin-bottom: 14px; position: relative; }
+      .contact p { color: var(--ink-soft); max-width: 540px; margin: 0 auto 34px; position: relative; }
+      .contact .hero-cta { justify-content: center; margin-top: 0; position: relative; }
 
-      /* ---------- Responsivo ---------- */
-      @media (max-width: 860px) {
-        /* Cabeçalho no fluxo da página: nada flutua sobre o hero */
-        header { position: relative; background: var(--bg-soft); }
-        .hero { min-height: calc(100svh - 80px); }
-        .hero-inner { grid-template-columns: 1fr; padding-top: 64px; }
-        .portrait { max-width: 420px; width: 100%; margin: 6px auto 0; }
-        h1 { font-size: clamp(4.2rem, 17vw, 6.2rem); }
-      }
-      @media (max-width: 760px) {
-        .about-grid { grid-template-columns: 1fr; }
-        .role-block { grid-template-columns: 1fr; gap: 8px; }
-        .metrics { grid-template-columns: 1fr; gap: 30px; }
-        .metric p { max-width: none; }
-        .project { grid-template-columns: 1fr auto; }
-        .project .idx { display: none; }
-        .labs { grid-template-columns: 1fr; }
-        .labs-links { align-items: flex-start; }
-        /* Menu em duas linhas próprias: marca em cima, links embaixo */
-        .nav { flex-direction: column; align-items: flex-start; gap: 2px; padding: 14px 20px 10px; }
-        .brand { font-size: 1.28rem; }
-        .nav-links { flex-wrap: wrap; margin-left: -9px; }
-        .nav-links a { padding: 10px 9px; font-size: 0.88rem; }
-        /* Lua pequena no céu do hero, abaixo do cabeçalho e longe do título */
-        .hero { min-height: calc(100svh - 108px); }
-        .hero-inner { padding-top: 84px; }
-        .moon-wrap { opacity: 0.5; width: 58px; top: 14px; right: 14px; }
-        .hero-meta { gap: 6px 14px; }
-      }
-      @media (max-width: 480px) {
-        .brand-sub { display: none; }
-        .contact-details a { flex-direction: column; gap: 2px; padding: 13px 6px; }
-        .contact-details .value { text-align: left; }
-      }
+      footer { padding: 34px 0 46px; text-align: center; color: var(--ink-dim); font-size: 0.92rem; }
+      footer .moon-mark { font-family: var(--serif); font-style: italic; color: var(--ink-soft); font-size: 1.05rem; display: block; margin-bottom: 6px; }
 
+      /* ---------- reveal ---------- */
+      .reveal { opacity: 0; transform: translateY(26px); transition: opacity 0.8s ease, transform 0.8s ease; }
+      .reveal.in { opacity: 1; transform: none; }
+      .d1 { transition-delay: 0.08s; } .d2 { transition-delay: 0.16s; } .d3 { transition-delay: 0.24s; }
+
+      @media (max-width: 920px) {
+        .stats { grid-template-columns: repeat(2, 1fr); }
+        .about-grid, .case { grid-template-columns: 1fr; }
+        .impact, .projects { grid-template-columns: 1fr; }
+        .impact-card:nth-child(2), .project:nth-child(2), .stat:nth-child(even) { transform: none; }
+        .impact-card:nth-child(2):hover, .project:nth-child(2):hover { transform: translateY(-5px); }
+        .moon { width: 130px; height: 130px; top: -40px; }
+        .nav-links a { padding: 6px 10px; font-size: 0.86rem; }
+      }
       @media (prefers-reduced-motion: reduce) {
+        .bubble, .star { animation: none; }
+        .reveal { opacity: 1; transform: none; transition: none; }
         html { scroll-behavior: auto; }
-        .star, .moon-halo { animation: none; }
-        .hero .reveal { animation: none; }
-        .btn, .project .arrow, a.project h3 { transition: none; }
       }
     </style>
   </head>
   <body>
+    <div class="sky" aria-hidden="true" id="sky">
+      <div class="moon"></div>
+    </div>
+
     <header>
-      <nav class="nav" aria-label="Navegação principal">
-        <a class="brand" href="#topo" aria-label="Guilherme Souto — início">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <path d="M20.6 14.5A8.8 8.8 0 1 1 9.5 3.4a7.2 7.2 0 1 0 11.1 11.1Z" fill="var(--moon)"/>
-          </svg>
-          Guilherme Souto <span class="brand-sub" style="font-family:Manrope,sans-serif;font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);font-weight:600;">· SoutoTech</span>
-        </a>
+      <nav>
+        <a class="brand" href="#top"><span class="orb"></span>SoutoTech</a>
         <div class="nav-links">
           <a href="#sobre">Sobre</a>
-          <a href="#trajetoria">Trajetória</a>
+          <a href="#impacto">Impacto</a>
           <a href="#projetos">Projetos</a>
           <a href="#contato">Contato</a>
         </div>
       </nav>
     </header>
 
-    <div class="hero" id="topo">
-      <div class="stars" id="stars" aria-hidden="true"></div>
-      <div class="moon-wrap" id="moon" aria-hidden="true">
-        <div class="moon-halo"></div>
-        <svg viewBox="0 0 100 100" fill="none" aria-hidden="true">
-          <defs>
-            <mask id="crescent-cut">
-              <rect width="100" height="100" fill="white"/>
-              <circle cx="66" cy="38" r="34" fill="black"/>
-            </mask>
-            <linearGradient id="moon-shade" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" class="moon-stop-a"/>
-              <stop offset="55%" class="moon-stop-b"/>
-              <stop offset="100%" class="moon-stop-c"/>
-            </linearGradient>
-          </defs>
-          <circle cx="46" cy="50" r="38" fill="url(#moon-shade)" mask="url(#crescent-cut)"/>
-        </svg>
-      </div>
-
-      <div class="hero-inner">
-        <div class="hero-copy">
-          <p class="hero-intro reveal">Oi, eu sou o</p>
-          <h1 class="reveal d1"><span class="first">Guilherme</span> <em>Souto</em></h1>
-          <p class="hero-role reveal d2">Suporte de TI, infraestrutura &amp; automação</p>
-          <p class="hero-lede reveal d2">
-            Eu sou a pessoa que chamam quando a rede cai, o sistema trava ou
-            alguma coisa simplesmente para de funcionar. E quando o problema
-            se repete, eu não fico só apagando incêndio — <strong>eu construo a
-            ferramenta que resolve de vez.</strong>
-          </p>
-          <div class="hero-actions reveal d3">
-            <a class="btn btn-solid" href="#projetos">Conhecer meu trabalho</a>
-            <a class="btn btn-ghost" href="#sobre">Sobre mim</a>
-          </div>
-          <div class="hero-meta reveal d3" aria-label="Informações rápidas">
-            <span><i></i> Vale Encantado — desde nov/2023</span>
-            <span><i></i> Brasil</span>
-            <span><i></i> Criador da Luna &amp; da linha Snow</span>
-          </div>
+    <main class="wrap" id="top">
+      <!-- ================= HERO ================= -->
+      <div class="hero">
+        <span class="eyebrow reveal"><span class="dot"></span>TI · Infraestrutura · Redes · Automação</span>
+        <h1 class="reveal d1">Oi, eu sou<br /><span class="name">Guilherme Souto</span></h1>
+        <p class="hero-role reveal d2">o cara que faz a tecnologia funcionar — e prova com números.</p>
+        <p class="hero-lead reveal d2">
+          Trabalho na área de TI do <strong>Vale Encantado Eco Park &amp; Hotel</strong> desde 2023,
+          cuidando de suporte, infraestrutura e redes de um parque inteiro. No caminho, criei a
+          <strong>Luna</strong>, um bot de WhatsApp que atende chamados em produção todos os dias,
+          e ferramentas próprias que uso e publico no GitHub.
+        </p>
+        <div class="hero-cta reveal d3">
+          <a class="btn btn-primary" href="#projetos">Ver o que eu construí</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/guilherme-souto-a01946247/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn-ghost" href="https://github.com/beemoon23" target="_blank" rel="noopener">GitHub</a>
         </div>
 
-        <aside class="portrait reveal d2" aria-label="Guilherme Souto">
-          <div class="portrait-moon" aria-hidden="true">
-            <svg width="30" height="30" viewBox="0 0 24 24" fill="none"><path d="M20.6 14.5A8.8 8.8 0 1 1 9.5 3.4a7.2 7.2 0 1 0 11.1 11.1Z" fill="var(--moon)"/></svg>
+        <div class="stats">
+          <div class="stat glass reveal">
+            <div class="num">−30%</div>
+            <div class="label">tickets de conectividade<span>após a modernização da rede GPON</span></div>
           </div>
-          <div class="portrait-mono" aria-hidden="true">G<em>S</em></div>
-          <p class="portrait-name">Guilherme Souto</p>
-          <p class="portrait-detail">TI na prática, todos os dias.<br />Redes, suporte e software feito à mão para problemas reais.</p>
-          <blockquote class="portrait-quote">
-            “A melhor infraestrutura é aquela que ninguém precisa notar.”
-            <span class="signature">— Guilherme</span>
-          </blockquote>
-        </aside>
+          <div class="stat glass reveal d1">
+            <div class="num">86</div>
+            <div class="label">dispositivos monitorados<span>em tempo real pelo Netwatch</span></div>
+          </div>
+          <div class="stat glass reveal d2">
+            <div class="num">~50</div>
+            <div class="label">tickets por semana<span>gerenciados no GLPI, com −40% no tempo de resolução</span></div>
+          </div>
+          <div class="stat glass reveal d3">
+            <div class="num">24/7</div>
+            <div class="label">bot em produção<span>a Luna atendendo chamados no WhatsApp desde ago/2026</span></div>
+          </div>
+        </div>
       </div>
-    </div>
 
-    <main>
+      <!-- ================= SOBRE ================= -->
       <section id="sobre">
-        <div class="section-head reveal">
-          <div class="rule"></div>
-          <h2>Prazer, eu sou<br />o <em>Guilherme.</em></h2>
-          <p class="section-sub" style="font-size:1.08rem;max-width:560px;">Não é só um portfólio de projetos — é o que eu faço todos os dias, do jeito que eu faço.</p>
-        </div>
+        <p class="kicker reveal">Sobre mim</p>
+        <h2 class="reveal">Infraestrutura de verdade,<br /><em>feita por quem põe a mão.</em></h2>
         <div class="about-grid">
-          <div class="reveal">
-            <p style="font-size:1.14rem;">
-              Meu nome é <strong>Guilherme Souto</strong> e eu trabalho com
-              <strong>suporte de TI e infraestrutura no Vale Encantado desde
-              novembro de 2023</strong>. Sou eu quem mantém a rede de pé, resolve
-              o que trava a operação e vai atrás do problema antes que ele vire
-              chamado.
+          <div class="about-card glass reveal">
+            <p>
+              Sou o <strong>Guilherme Souto</strong>, profissional de TI com bacharelado em
+              <strong>Sistemas de Informação</strong> e experiência prática onde a teoria encontra o
+              mundo real: um eco park com hotel, onde a rede precisa funcionar para hóspedes,
+              equipes e sistemas ao mesmo tempo — todo dia, sem pausa.
             </p>
             <p>
-              Com o tempo, percebi que muita coisa no suporte se repete. Em vez
-              de fazer a mesma tarefa cem vezes, eu prefiro parar, entender e
-              construir a ferramenta que resolve ela de vez. Foi assim que
-              nasceram a Luna e os projetos da linha Snow — nada veio de
-              tutorial, tudo veio de um problema real, num dia real de trabalho.
+              Meu trabalho mistura <strong>suporte, infraestrutura, redes e automação</strong>. Eu não
+              só apago incêndio: quando um problema se repete, eu construo a ferramenta que resolve.
+              Foi assim que nasceram a Luna, o Netwatch e as minhas ferramentas pessoais — cada uma
+              nasceu de uma dor real e continua rodando.
             </p>
             <p>
-              Fora do trabalho, sigo construindo no meu laboratório, a SnowTech
-              Labs. É onde testo ideias com calma, sem pressa de virar produto.
+              Gosto de tecnologia com alma: sistemas confiáveis, interfaces bonitas e código que eu
+              consigo defender linha por linha. Se algo está no ar com o meu nome, está funcionando.
             </p>
           </div>
-          <ul class="focus-list reveal d1">
-            <li><span class="dot"></span>Redes e conectividade (GPON, monitoramento)</li>
-            <li><span class="dot"></span>Suporte e infraestrutura de TI</li>
-            <li><span class="dot"></span>Automação de atendimento e processos</li>
-            <li><span class="dot"></span>Ferramentas desktop sob medida</li>
-          </ul>
-        </div>
-      </section>
-
-      <section class="manifesto" aria-label="Frase pessoal">
-        <figure style="margin:0;">
-          <blockquote>“Eu não quero só que funcione hoje.<br />Eu quero que <em>continue funcionando</em> amanhã.”</blockquote>
-          <figcaption>— Guilherme Souto, sobre o próprio trabalho</figcaption>
-        </figure>
-      </section>
-
-      <section id="trajetoria">
-        <div class="section-head reveal">
-          <div class="rule"></div>
-          <h2>Trajetória</h2>
-          <p class="section-sub">Onde o trabalho acontece — e o que ele mudou na prática.</p>
-        </div>
-
-        <div class="role-block reveal">
-          <div class="role-when">Nov 2023 — presente</div>
-          <div class="role-body">
-            <h3>Suporte de TI &amp; Infraestrutura</h3>
-            <p class="where">Vale Encantado</p>
-            <p>
-              Responsável pela operação de TI do parque: rede, conectividade e
-              suporte às equipes. Conduzi a migração da rede para GPON,
-              substituindo os conversores antigos e reorganizando a
-              infraestrutura de conectividade.
-            </p>
-          </div>
-        </div>
-
-        <div class="metrics reveal">
-          <div class="metric">
-            <span class="num">23</span>
-            <p>conversores substituídos na migração para GPON</p>
-          </div>
-          <div class="metric">
-            <span class="num"><span>−</span>30<span>%</span></span>
-            <p>nos chamados de conectividade depois da migração</p>
-          </div>
-          <div class="metric">
-            <span class="num"><span>−</span>40<span>%</span></span>
-            <p>no tempo de resolução dos atendimentos</p>
+          <div class="facts glass reveal d1">
+            <div class="fact">
+              <span class="ico">🌙</span>
+              <div><b>Área de TI — Vale Encantado</b><span>Eco Park &amp; Hotel, desde novembro de 2023</span></div>
+            </div>
+            <div class="fact">
+              <span class="ico">🎓</span>
+              <div><b>Sistemas de Informação</b><span>Bacharelado concluído na Estácio em jun/2026</span></div>
+            </div>
+            <div class="fact">
+              <span class="ico">🛠️</span>
+              <div><b>Suporte · Redes · Automação</b><span>Do chamado ao script que evita o próximo</span></div>
+            </div>
+            <div class="fact">
+              <span class="ico">❄️</span>
+              <div><b>Família Snow</b><span>Ferramentas próprias publicadas no GitHub</span></div>
+            </div>
           </div>
         </div>
       </section>
 
+      <!-- ================= IMPACTO ================= -->
+      <section id="impacto">
+        <p class="kicker reveal">Impacto no Vale Encantado</p>
+        <h2 class="reveal">Resultado que se mede,<br /><em>não que se promete.</em></h2>
+        <p class="section-lead reveal">
+          Três frentes que mudaram a operação de TI do parque — rede, cobertura e atendimento —
+          todas com número antes e depois.
+        </p>
+        <div class="impact">
+          <article class="impact-card glass reveal">
+            <span class="tag">Redes · GPON</span>
+            <h3>Modernização da rede óptica</h3>
+            <p>
+              Substituí <strong>23 conversores</strong> na migração para GPON e reorganizei a
+              infraestrutura de conectividade do parque. Resultado: cerca de
+              <strong>30% menos tickets</strong> de problemas de conexão.
+            </p>
+          </article>
+          <article class="impact-card glass reveal d1">
+            <span class="tag">Wi-Fi · Cobertura</span>
+            <h3>40 access points no parque</h3>
+            <p>
+              Implantei e gerencio aproximadamente <strong>40 access points</strong> cobrindo cerca
+              de <strong>70% da área do parque</strong> — hóspedes e equipes conectados onde antes
+              o sinal simplesmente não chegava.
+            </p>
+          </article>
+          <article class="impact-card glass reveal d2">
+            <span class="tag">Suporte · GLPI</span>
+            <h3>Atendimento mais rápido</h3>
+            <p>
+              Com o GLPI organizado e automações em volta dele, a operação processa cerca de
+              <strong>50 tickets por semana</strong> com <strong>40% menos tempo de resolução</strong>
+              — menos espera para quem precisa, menos retrabalho para quem atende.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ================= PROJETOS ================= -->
       <section id="projetos">
-        <div class="section-head reveal">
-          <div class="rule"></div>
-          <h2>Projetos</h2>
-          <p class="section-sub">Ferramentas que nasceram de problemas reais do trabalho — e continuam evoluindo.</p>
-        </div>
+        <p class="kicker reveal">Projetos</p>
+        <h2 class="reveal">O que eu construí<br /><em>e continua de pé.</em></h2>
+        <p class="section-lead reveal">
+          Nada de projeto de vitrine: o que está aqui roda em produção ou está publicado para
+          qualquer pessoa usar.
+        </p>
 
-        <article class="featured reveal">
-          <span class="tag">Projeto principal</span>
-          <h3>Luna</h3>
-          <p>
-            Uma assistente que conecta o WhatsApp ao GLPI e automatiza o
-            atendimento de suporte: recebe as solicitações, organiza os chamados
-            e avisa a equipe quando uma avaliação baixa chega. É o meu maior
-            projeto — nasceu dentro da operação do Vale Encantado e hoje cuida
-            de boa parte do fluxo de atendimento.
-          </p>
-          <p class="note">Em uso na operação do Vale Encantado · repositório privado</p>
+        <article class="case glass reveal">
+          <div>
+            <span class="badge-prod">● Em produção desde ago/2026</span>
+            <h3>Luna 🌙</h3>
+            <p>
+              A Luna é o meu maior projeto: um <strong>bot de WhatsApp integrado ao GLPI</strong> que
+              virou a porta de entrada dos chamados de TI e manutenção do Vale Encantado. Quem
+              precisa de ajuda manda mensagem; a Luna abre, roteia e acompanha o chamado até a
+              resolução — sem ninguém precisar caçar o técnico pelo parque.
+            </p>
+            <p>
+              Ela nasceu porque o atendimento dependia de mensagens soltas e memória humana. Hoje é
+              um sistema: <strong>roteamento por área, alertas para a equipe, controle de SLA e
+              avaliação de cada atendimento</strong>, rodando todos os dias em produção real.
+            </p>
+          </div>
+          <ul class="case-features">
+            <li><b>Roteamento por área</b> — cada chamado cai direto na equipe certa</li>
+            <li><b>Alertas em tempo real</b> — chamado crítico e avaliação baixa avisam a equipe na hora</li>
+            <li><b>SLA sob controle</b> — escalonamento automático do que está atrasando</li>
+            <li><b>Qualidade medida</b> — avaliação de 1 a 5 em cada atendimento encerrado</li>
+          </ul>
         </article>
 
-        <ul class="project-list">
-          <li class="reveal">
-            <a class="project" href="https://github.com/beemoon23/netwatch" target="_blank" rel="noopener">
-              <span class="idx">01</span>
-              <div>
-                <h3>Netwatch <span class="arrow" aria-hidden="true">↗</span></h3>
-                <p>Monitoramento de rede para enxergar falhas de conectividade antes que virem chamados.</p>
-              </div>
-              <span class="kind">Redes</span>
-            </a>
-          </li>
-          <li class="reveal">
-            <a class="project" href="https://github.com/beemoon23/SnowDownloader" target="_blank" rel="noopener">
-              <span class="idx">02</span>
-              <div>
-                <h3>SnowDownloader <span class="arrow" aria-hidden="true">↗</span></h3>
-                <p>Gerenciador de downloads direto e sem complicação, feito para o uso diário.</p>
-              </div>
-              <span class="kind">Desktop</span>
-            </a>
-          </li>
-          <li class="reveal">
-            <a class="project" href="https://github.com/beemoon23/SnowShot" target="_blank" rel="noopener">
-              <span class="idx">03</span>
-              <div>
-                <h3>SnowShot <span class="arrow" aria-hidden="true">↗</span></h3>
-                <p>Captura de tela rápida, do jeito que o suporte precisa: aperta, captura, compartilha.</p>
-              </div>
-              <span class="kind">Desktop</span>
-            </a>
-          </li>
-          <li class="reveal">
-            <a class="project" href="https://github.com/beemoon23/SnowToolkit" target="_blank" rel="noopener">
-              <span class="idx">04</span>
-              <div>
-                <h3>SnowToolkit <span class="arrow" aria-hidden="true">↗</span></h3>
-                <p>Um conjunto de utilitários de suporte reunidos num lugar só, para as tarefas de sempre.</p>
-              </div>
-              <span class="kind">Utilitários</span>
-            </a>
-          </li>
-          <li class="reveal">
-            <a class="project" href="https://github.com/beemoon23/enchantdesk" target="_blank" rel="noopener">
-              <span class="idx">05</span>
-              <div>
-                <h3>EnchantDesk <span class="arrow" aria-hidden="true">↗</span></h3>
-                <p>Ferramenta de apoio ao atendimento, pensada para deixar o suporte mais ágil.</p>
-              </div>
-              <span class="kind">Suporte</span>
-            </a>
-          </li>
-          <li class="reveal">
-            <a class="project" href="https://github.com/beemoon23/BatteryTray" target="_blank" rel="noopener">
-              <span class="idx">06</span>
-              <div>
-                <h3>BatteryTray <span class="arrow" aria-hidden="true">↗</span></h3>
-                <p>A bateria do notebook sempre visível na bandeja do sistema, sem abrir janela nenhuma.</p>
-              </div>
-              <span class="kind">Desktop</span>
-            </a>
-          </li>
-        </ul>
-
-        <div class="labs reveal">
-          <div>
-            <h3>SnowTech Labs</h3>
+        <div class="projects">
+          <a class="project glass reveal" href="https://github.com/beemoon23/netwatch" target="_blank" rel="noopener">
+            <span class="orb">📡</span>
+            <h3>Netwatch</h3>
             <p>
-              Meu laboratório independente de tecnologia — onde os projetos Snow
-              ganham casa própria e novas ideias são testadas antes de virar
-              produto. Ainda em fase de fundação.
+              Monitoramento de rede que vigia <strong>86 dispositivos</strong> do parque e avisa
+              antes do problema virar chamado. Se algo cai, eu sei primeiro — não o hóspede.
             </p>
-          </div>
-          <div class="labs-links">
-            <a href="https://beemoon23.github.io/snowtech-labs/" target="_blank" rel="noopener">Visitar o site <span aria-hidden="true">→</span></a>
-            <a class="secondary" href="https://github.com/beemoon23/snowtech-labs" target="_blank" rel="noopener">Ver no GitHub <span aria-hidden="true">↗</span></a>
+            <div class="meta"><span class="stack">Monitoramento · Redes</span><span class="go">GitHub →</span></div>
+          </a>
+          <a class="project glass reveal d1" href="https://github.com/beemoon23/SnowDownloader" target="_blank" rel="noopener">
+            <span class="orb">❄️</span>
+            <h3>SnowDownloader</h3>
+            <p>
+              Baixador de vídeos para Windows com uma regra simples: <strong>colou o link, baixou</strong> —
+              em até 4K, sem malabarismo. Interface própria, fila, histórico e atualização automática.
+            </p>
+            <div class="meta"><span class="stack">Windows · C# · WinUI</span><span class="go">GitHub →</span></div>
+          </a>
+          <a class="project glass reveal d2" href="https://github.com/beemoon23/SnowToolkit" target="_blank" rel="noopener">
+            <span class="orb">🧰</span>
+            <h3>SnowToolkit</h3>
+            <p>
+              Caixa de ferramentas de manutenção para Windows: utilidades de limpeza e diagnóstico
+              reunidas num app só, feito para resolver rápido o que o suporte enfrenta todo dia.
+            </p>
+            <div class="meta"><span class="stack">Windows · Utilidades</span><span class="go">GitHub →</span></div>
+          </a>
+        </div>
+      </section>
+
+      <!-- ================= HABILIDADES ================= -->
+      <section id="habilidades">
+        <p class="kicker reveal">Habilidades</p>
+        <h2 class="reveal">Meu arsenal</h2>
+        <div class="skills reveal">
+          <span class="skill hot">Infraestrutura de TI</span>
+          <span class="skill hot">Redes &amp; GPON</span>
+          <span class="skill hot">Automação</span>
+          <span class="skill">Suporte técnico</span>
+          <span class="skill">GLPI</span>
+          <span class="skill">Monitoramento de rede</span>
+          <span class="skill">Wi-Fi corporativo</span>
+          <span class="skill">Node.js</span>
+          <span class="skill">Bots de WhatsApp</span>
+          <span class="skill">SQL</span>
+          <span class="skill">Windows</span>
+          <span class="skill">Linux</span>
+          <span class="skill">Git &amp; GitHub</span>
+        </div>
+      </section>
+
+      <!-- ================= CONTATO ================= -->
+      <section id="contato">
+        <div class="contact glass reveal">
+          <p class="kicker">Contato</p>
+          <h2>Bora conversar?</h2>
+          <p>
+            Se você procura alguém que cuida da infraestrutura, automatiza o repetitivo e ainda
+            constrói a ferramenta que falta — a gente precisa se falar.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="https://www.linkedin.com/in/guilherme-souto-a01946247/" target="_blank" rel="noopener">Me chama no LinkedIn</a>
+            <a class="btn btn-ghost" href="https://github.com/beemoon23" target="_blank" rel="noopener">Vê meu GitHub</a>
           </div>
         </div>
       </section>
     </main>
 
-    <footer id="contato">
-      <div class="moon-small reveal" aria-hidden="true">
-        <svg width="30" height="30" viewBox="0 0 24 24" fill="none">
-          <path d="M20.6 14.5A8.8 8.8 0 1 1 9.5 3.4a7.2 7.2 0 1 0 11.1 11.1Z" fill="var(--moon)" opacity="0.85"/>
-        </svg>
-      </div>
-      <p class="reveal" style="font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:1.35rem;color:var(--violet);margin:0 0 6px;">— Guilherme Souto</p>
-      <h2 class="reveal" style="font-size:clamp(2.8rem,7vw,4.4rem);">Fala comigo.</h2>
-      <p class="reveal d1" style="font-size:1.05rem;">
-        Seja um projeto, uma ideia ou só trocar uma ideia sobre redes,
-        suporte e automação — sou eu mesmo quem lê e responde.
-      </p>
-      <div class="contact-details reveal d1">
-        <a href="mailto:guisouto2310@gmail.com">
-          <span class="label">E-mail</span>
-          <span class="value">guisouto2310@gmail.com</span>
-        </a>
-        <a href="https://wa.me/5511956109352" target="_blank" rel="noopener">
-          <span class="label">Telefone / WhatsApp</span>
-          <span class="value">+55 (11) 95610-9352 <span class="arrow" aria-hidden="true">↗</span></span>
-        </a>
-        <a href="https://www.linkedin.com/in/guilherme-souto-a01946247/" target="_blank" rel="noopener">
-          <span class="label">LinkedIn</span>
-          <span class="value">Guilherme Souto <span class="arrow" aria-hidden="true">↗</span></span>
-        </a>
-      </div>
-      <div class="contact-links reveal d2">
-        <a class="btn btn-solid" href="https://github.com/beemoon23" target="_blank" rel="noopener">Meu GitHub — @beemoon23</a>
-        <a class="btn btn-ghost" href="https://beemoon23.github.io/portfolio/" target="_blank" rel="noopener">Site atual</a>
-      </div>
-      <div class="fineprint">
-        <span>© <span id="year">2026</span> Guilherme Souto · SoutoTech</span>
-        <a href="#topo">Voltar ao topo ↑</a>
-      </div>
+    <footer>
+      <span class="moon-mark">sob a mesma lua, construindo coisas que funcionam.</span>
+      Guilherme Souto · SoutoTech · <span id="year"></span>
     </footer>
 
     <script>
-      // Estrelas discretas no céu do hero
+      document.getElementById("year").textContent = new Date().getFullYear();
+
+      // céu: estrelas e bolhas geradas
       (function () {
-        var box = document.getElementById("stars");
-        if (!box) return;
-        var frag = document.createDocumentFragment();
-        for (var i = 0; i < 24; i++) {
+        var sky = document.getElementById("sky");
+        var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        for (var i = 0; i < 90; i++) {
           var s = document.createElement("span");
           s.className = "star";
-          var size = Math.random() < 0.82 ? 2 : 3;
-          s.style.width = size + "px";
-          s.style.height = size + "px";
-          s.style.left = (Math.random() * 100).toFixed(2) + "%";
-          s.style.top = (Math.random() * 100).toFixed(2) + "%";
-          s.style.setProperty("--tw", (3.5 + Math.random() * 5).toFixed(2) + "s");
-          s.style.animationDelay = (Math.random() * 6).toFixed(2) + "s";
-          frag.appendChild(s);
+          var size = Math.random() * 2.2 + 0.8;
+          s.style.width = s.style.height = size + "px";
+          s.style.left = Math.random() * 100 + "vw";
+          s.style.top = Math.random() * 100 + "vh";
+          s.style.animationDelay = (Math.random() * 4).toFixed(2) + "s";
+          sky.appendChild(s);
         }
-        box.appendChild(frag);
+        if (!reduce) {
+          for (var j = 0; j < 14; j++) {
+            var b = document.createElement("span");
+            b.className = "bubble";
+            var bs = Math.random() * 46 + 12;
+            b.style.width = b.style.height = bs + "px";
+            b.style.left = Math.random() * 100 + "vw";
+            b.style.animationDuration = (Math.random() * 16 + 18).toFixed(1) + "s";
+            b.style.animationDelay = (Math.random() * 20).toFixed(1) + "s";
+            sky.appendChild(b);
+          }
+        }
       })();
 
-      // Lua acompanha a rolagem com um deslize bem leve
+      // reveal ao rolar
       (function () {
-        var moon = document.getElementById("moon");
-        if (!moon) return;
-        var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-        if (reduce) return;
-        var ticking = false;
-        function update() {
-          var y = window.scrollY || 0;
-          moon.style.transform = "translateY(" + Math.min(y * 0.12, 90) + "px)";
-          ticking = false;
+        var els = document.querySelectorAll(".reveal");
+        if (!("IntersectionObserver" in window)) {
+          els.forEach(function (el) { el.classList.add("in"); });
+          return;
         }
-        window.addEventListener("scroll", function () {
-          if (!ticking) { ticking = true; requestAnimationFrame(update); }
-        }, { passive: true });
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+          });
+        }, { threshold: 0.12 });
+        els.forEach(function (el) { io.observe(el); });
       })();
-
-      document.getElementById("year").textContent = new Date().getFullYear();
     </script>
   </body>
 </html>
